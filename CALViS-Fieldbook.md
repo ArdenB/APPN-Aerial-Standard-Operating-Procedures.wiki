@@ -503,10 +503,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    ./USYD_Narrabri/2025_SIFCal/2025IAWatson_F/CALVIS/20250825/RunOverview.csv
    ```
 
-   > [!IMPORTANT]
-   > When data from a failed run is being kept (e.g. debugging with GRYFN),
-   > the `RunFailed` boolean column of `RunOverview.csv` must be set to
-   > `True`.
+> [!IMPORTANT]
+> When data from a failed run is being kept (e.g. debugging with GRYFN),
+> the `RunFailed` boolean column of `RunOverview.csv` must be set to
+> `True`.
 
 5. The bundled `.graw` should be saved in the same `T0_raw` folder.
 6. The `.gpro` should be generated using the APPN GPT Pipeline (`.json` and
