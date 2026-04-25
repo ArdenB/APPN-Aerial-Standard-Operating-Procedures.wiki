@@ -1,5 +1,8 @@
 # Data Folder Structure
 
+> **Locked revision 1.0** — published 2026-04-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/DataManagement/DataFolderStructure/DataFolderStructure.md).
+
+
 APPN aerial data follows a standard folder layout so raw, processed, and
 metadata artefacts are consistent across nodes, sites, sensors, and runs.
 
