@@ -14,18 +14,25 @@ Full specification:
 ## Standard path
 
 ```
-./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/Run_{XX}/T0_raw
+./{NodeName}/{Project}/{Site}/{Sensor}/
+  {YYYYMMDD}/Run_{XX}/T0_raw
 ```
 
 ## Per-run / per-day artefacts
 
-| Artefact         | Location                                                                                       | Notes                                           |
-| ---------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| Raw capture data | `./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/Run_{XX}/T0_raw`                            | Hyperspec cubes, LiDAR, GNSS-INS, `.graw`       |
-| GCP data         | `./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/Run_{XX}/T0_raw/Vault`                      | Location may change; see fieldbook              |
-| Field notes      | `./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/FieldNotes.txt`                             | Per-day, free-text issues log                   |
-| Run overview     | `./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/RunOverview.csv`                            | Per-run metadata (APEx conditions, `RunFailed`) |
-| Processed data   | `./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/Run_{XX}/T1_proc`                           | `.gpro` from APPN GPT pipeline                  |
+All paths below are relative to the per-day folder:
+
+```
+./{NodeName}/{Project}/{Site}/{Sensor}/{YYYYMMDD}/
+```
+
+| Artefact         | Suffix under day folder        | Notes                                           |
+| ---------------- | ------------------------------ | ----------------------------------------------- |
+| Raw capture data | `Run_{XX}/T0_raw`              | Hyperspec cubes, LiDAR, GNSS-INS, `.graw`       |
+| GCP data         | `Run_{XX}/T0_raw/Vault`        | Location may change; see fieldbook              |
+| Field notes      | `FieldNotes.txt`               | Per-day, free-text issues log                   |
+| Run overview     | `RunOverview.csv`              | Per-run metadata (APEx conditions, `RunFailed`) |
+| Processed data   | `Run_{XX}/T1_proc`             | `.gpro` from APPN GPT pipeline                  |
 
 > [!IMPORTANT]
 > When data from a failed run is being kept (e.g. for debugging with GRYFN),

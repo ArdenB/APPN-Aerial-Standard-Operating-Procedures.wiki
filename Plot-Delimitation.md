@@ -198,7 +198,9 @@ for the full naming convention).
 Formal path:
 
 ```
-{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/Documentation/Plot_Layout/
+{Node}/
+  {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+  {YYYYSiteName[_F|C]}/Documentation/Plot_Layout/
 ```
 
 Example:

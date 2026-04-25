@@ -51,7 +51,10 @@ created `QC_data` folder inside `T1_proc`, following the
 Formal path:
 
 ```
-./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/QC_data/
+./{Node}/
+  {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+  {YYYYSiteName[_F|C]}/
+  {SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/QC_data/
 ```
 
 Example:

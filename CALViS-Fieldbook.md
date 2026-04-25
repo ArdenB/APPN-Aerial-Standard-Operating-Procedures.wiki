@@ -238,8 +238,7 @@ analysis across APPN operations.
 
 ## CALViS Sensor Configuration
 
-> [!TIP]
-> **Setting Exposure**
+#### Setting Exposure
 
 1. Place the GRYFN exposure reference panel (82%) under the lens.
    - Point the centerline of the drone at the sun (to reduce shadows).
@@ -290,53 +289,49 @@ analysis across APPN operations.
 9. Toggle Hyperspec III to the SWIR sensor.
 10. Repeat the frame period / exposure steps for the SWIR sensor.
 
-> [!TIP]
-> **Setting Flight Plan**
+#### Setting Flight Plan
 
-11. Open the **GPS** tab.
-12. Upload the HSI polygon KML file.
-    - Take note of the current ground-level altitude.
-13. Open the **Capture** tab.
-    - Ensure the number of active polygons shows the correct amount.
-14. Update the name of the data collection folder.
-15. Ensure the frame period and exposure have carried over properly from the
-    Live Video tab sensors.
-16. Ensure the number of active polygons shows the correct amount.
+1. Open the **GPS** tab.
+2. Upload the HSI polygon KML file.
+   - Take note of the current ground-level altitude.
+3. Open the **Capture** tab.
+   - Ensure the number of active polygons shows the correct amount.
+4. Update the name of the data collection folder.
+5. Ensure the frame period and exposure have carried over properly from the
+   Live Video tab sensors.
+6. Ensure the number of active polygons shows the correct amount.
 
-> [!TIP]
-> **Setting Dark Reference**
+#### Setting Dark Reference
 
-17. Place the lens cap on the sensor.
-18. Toggle **Dark Reference**.
-19. Click **Start**.
-    - You should hear two clicks, signaling that the dark reference is
-      complete.
+1. Place the lens cap on the sensor.
+2. Toggle **Dark Reference**.
+3. Click **Start**.
+   - You should hear two clicks, signaling that the dark reference is
+     complete.
 
-> [!TIP]
-> **Setting Flight Parameters**
+#### Setting Flight Parameters
 
-20. After the dark reference is complete, open the **Advanced** tab next to
-    polygons.
-21. Recall your ground-level altitude from the GPS tab.
-22. Set the minimum polygon altitude high enough above ground level to allow
-    the alignment procedure.
-    - 5–10 m above ground at minimum, preferably at least 20 m below flight
-      altitude if possible.
-23. Set the maximum polygon altitude high enough above your flight altitude
-    to give buffer in case of slight altitude offsets.
-    - At least 10 m above flight altitude. Unless the pilot plans on flying
-      above the polygon to return home after the mission, this can be set as
-      high as you'd like.
-24. Press **Start**. Wait until the **Pause** icon appears.
+1. After the dark reference is complete, open the **Advanced** tab next to
+   polygons.
+2. Recall your ground-level altitude from the GPS tab.
+3. Set the minimum polygon altitude high enough above ground level to allow
+   the alignment procedure.
+   - 5–10 m above ground at minimum, preferably at least 20 m below flight
+     altitude if possible.
+4. Set the maximum polygon altitude high enough above your flight altitude
+   to give buffer in case of slight altitude offsets.
+   - At least 10 m above flight altitude. Unless the pilot plans on flying
+     above the polygon to return home after the mission, this can be set as
+     high as you'd like.
+5. Press **Start**. Wait until the **Pause** icon appears.
 
-> [!TIP]
-> **Completing the Setup**
+#### Completing the Setup
 
-25. Disconnect the ethernet cable from the VNIR and SWIR ports.
-26. Remove the exposure reference panel.
-27. **Remove the lens cap!**
-28. Connect the LiDAR ethernet cable to the VNIR port.
-29. Begin flight operations.
+1. Disconnect the ethernet cable from the VNIR and SWIR ports.
+2. Remove the exposure reference panel.
+3. **Remove the lens cap!**
+4. Connect the LiDAR ethernet cable to the VNIR port.
+5. Begin flight operations.
 
 ---
 
@@ -442,7 +437,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/
    ```
 
    Example:
@@ -457,7 +455,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/Vault/
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/Vault/
    ```
 
    Example:
@@ -472,7 +473,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/FieldNotes.txt
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/FieldNotes.txt
    ```
 
    Example:
@@ -487,7 +491,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/RunOverview.csv
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/RunOverview.csv
    ```
 
    Example:
@@ -508,7 +515,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/
    ```
 
    Example:

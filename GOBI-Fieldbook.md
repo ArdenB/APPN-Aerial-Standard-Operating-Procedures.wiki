@@ -276,7 +276,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/
    ```
 
    Example:
@@ -291,7 +294,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/Vault/
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/Vault/
    ```
 
    Example:
@@ -306,7 +312,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/FieldNotes.txt
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/FieldNotes.txt
    ```
 
    Example:
@@ -321,7 +330,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/RunOverview.csv
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/RunOverview.csv
    ```
 
    Example:
@@ -342,7 +354,10 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    Formal path:
 
    ```
-   ./{Node}/{YYYY_ProjectDesc[_I|E][_Researcher][_org]}/{YYYYSiteName[_F|C]}/{SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/
    ```
 
    Example:
