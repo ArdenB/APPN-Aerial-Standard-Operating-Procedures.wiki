@@ -7,6 +7,7 @@
 - [GOBI Fieldbook](GOBI-Fieldbook)
 
 ### Flight Design
+- [Standard Flight Procedure](Standard-Flight)
 - [Validation Flight](Validation-Flight)
 
 ### Quality Assurance
@@ -21,4 +22,4 @@
 ### External
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
 
-_Locked revision 1.0 — 2026-04-25_
+_Locked revision 1.0 — 2026-04-26_

@@ -1,6 +1,6 @@
 # APPN – Plot Delimitation
 
-> **Locked revision 1.0** — published 2026-04-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/PlotProtocols/PlotDelimitation/Plot_Delimitation.md).
+> **Locked revision 1.0** — published 2026-04-26. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/PlotProtocols/PlotDelimitation/Plot_Delimitation.md).
 
 
 > [!WARNING]

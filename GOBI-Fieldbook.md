@@ -1,6 +1,6 @@
 # APPN – GOBI M350 Fieldbook
 
-> **Locked revision 1.0** — published 2026-04-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_FieldBook.md).
+> **Locked revision 1.0** — published 2026-04-26. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_FieldBook.md).
 
 
 This fieldbook provides a standardised operational guide for APPN GOBI UAV
