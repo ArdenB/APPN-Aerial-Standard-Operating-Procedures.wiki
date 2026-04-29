@@ -1,7 +1,11 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.0** — published 2026-04-26. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.0** — published 2026-04-29. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 
+
+For a high-level description of the CALViS sensor package and how it sits
+alongside the other APPN platforms, see the
+[Platforms Overview](../PlatformsOverview/Platforms_Overview.md).
 
 This fieldbook provides a standardised operational guide for APPN CALViS UAV
 deployments, supporting safe flight operations, consistent sensor
