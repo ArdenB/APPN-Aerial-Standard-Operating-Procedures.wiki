@@ -6,7 +6,8 @@
 ### Sensor Fieldbooks
 - [Platforms Overview](Platforms-Overview)
 - [CALViS Fieldbook](CALViS-Fieldbook)
-- [GOBI Fieldbook](GOBI-Fieldbook)
+- [GOBI M350 Fieldbook](GOBI-M350-Fieldbook)
+- [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook)
 - [M3M Fieldbook](M3M-Fieldbook)
 - [HiRes Fieldbook](HiRes-Fieldbook)
 

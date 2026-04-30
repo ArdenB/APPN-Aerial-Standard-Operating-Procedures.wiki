@@ -16,7 +16,8 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | --- | --- | :---: | :---: | :---: | :---: | :---: | --- |
 | [Platforms Overview](Platforms-Overview) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
 | [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [GOBI Fieldbook](GOBI-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | IF1200 flight-mode terminology TBC |
 | [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Stub — content pending |
 | [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Stub — content pending |
 | [Standard Flight Procedure](Standard-Flight) | Flight Design | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  |
@@ -31,9 +32,9 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 
 ## Summary
 
-- Documents tracked: **14**
-- Drafted: **11 / 14**
-- EWG feedback: **0 / 14**
-- Modified: **0 / 14**
-- Approved: **0 / 14**
-- Adopted: **0 / 14**
+- Documents tracked: **15**
+- Drafted: **12 / 15**
+- EWG feedback: **0 / 15**
+- Modified: **0 / 15**
+- Approved: **0 / 15**
+- Adopted: **0 / 15**
