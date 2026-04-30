@@ -1,5 +1,13 @@
 # Document Status
 
+<p align="center">
+  <a href="CALViS-Fieldbook"><img src="https://img.shields.io/badge/CALViS-6f901e" alt="CALViS" /></a>
+  <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
+  <a href="GOBI-IF1200-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(IF1200)-6f901e" alt="GOBI (IF1200)" /></a>
+  <a href="HiRes-Fieldbook"><img src="https://img.shields.io/badge/HiRes-6f901e" alt="HiRes" /></a>
+  <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
+</p>
+
 _Generated from `publish.yaml` on 2026-04-30 for revision 1.0._
 
 **Stages**
