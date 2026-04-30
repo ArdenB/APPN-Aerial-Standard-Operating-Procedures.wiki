@@ -1,6 +1,8 @@
 # APPN – GOBI M350 Fieldbook
 
-> **Locked revision 1.0** — published 2026-04-29. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_FieldBook.md).
+> **Locked revision 1.0** — published 2026-04-30. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_FieldBook.md).
+>
+> **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
 
 For a high-level description of the GOBI sensor package and how it sits

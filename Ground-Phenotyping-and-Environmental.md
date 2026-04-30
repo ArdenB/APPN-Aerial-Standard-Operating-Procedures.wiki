@@ -1,6 +1,8 @@
 # Ground-Based Phenotyping and Environmental Platforms
 
-> **Locked revision 1.0** — published 2026-04-29. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/GroundPlatforms/PhenotypingAndEnvironmental/Ground_Phenotyping_and_Environmental.md).
+> **Locked revision 1.0** — published 2026-04-30. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/GroundPlatforms/PhenotypingAndEnvironmental/Ground_Phenotyping_and_Environmental.md).
+>
+> **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
 
 In addition to UAV-based phenotyping platforms, APPN field operations make use

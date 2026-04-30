@@ -1,6 +1,8 @@
 # Validation Test Flight Procedure
 
-> **Locked revision 1.0** — published 2026-04-29. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/ValidationFlight/Validation_Flight.md).
+> **Locked revision 1.0** — published 2026-04-30. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/ValidationFlight/Validation_Flight.md).
+>
+> **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
 
 **Version 1.0 – April 2026**

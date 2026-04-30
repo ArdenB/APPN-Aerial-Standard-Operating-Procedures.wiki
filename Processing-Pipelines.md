@@ -1,6 +1,8 @@
 # Processing Pipelines
 
-> **Locked revision 1.0** — published 2026-04-29. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
+> **Locked revision 1.0** — published 2026-04-30. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
+>
+> **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
 
 This page documents the standardised GRYFN processing pipeline YAML files used

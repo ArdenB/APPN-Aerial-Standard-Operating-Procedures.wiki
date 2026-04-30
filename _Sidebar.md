@@ -1,6 +1,7 @@
 ## APPN Aerial SOP
 
 - [Home](Home)
+- [Document status](Status)
 
 ### Sensor Fieldbooks
 - [Platforms Overview](Platforms-Overview)
@@ -33,4 +34,4 @@
 ### External
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
 
-_Locked revision 1.0 — 2026-04-29_
+_Locked revision 1.0 — 2026-04-30_
