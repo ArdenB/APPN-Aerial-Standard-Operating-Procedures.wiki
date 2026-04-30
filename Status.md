@@ -20,23 +20,23 @@ _Generated from `publish.yaml` on 2026-04-30 for revision 1.0._
 
 Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/publish.yaml) to advance.
 
-| Document | Category | Drafted | EWG feedback | Modified | Approved | Adopted | Notes |
-| --- | --- | :---: | :---: | :---: | :---: | :---: | --- |
-| [Platforms Overview](Platforms-Overview) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | IF1200 flight-mode terminology TBC |
-| [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Stub — content pending |
-| [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Stub — content pending |
-| [Standard Flight Procedure](Standard-Flight) | Flight Design | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Validation Flight](Validation-Flight) | Flight Design | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [QA Process](QA-Process) | Quality Assurance | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [QC and Reporting](QC-and-Reporting) | Quality Assurance | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Plot Delimitation](Plot-Delimitation) | Plot Protocols | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Data Folder Structure](Data-Folder-Structure) | Data Management | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Standard Data Products](Standard-Data-Products) | Processing & Data Products | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Ground-Based Platforms | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
+| Document | Category | Status | Drafted | EWG feedback | Modified | Approved | Adopted | Notes |
+| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | --- |
+| [Platforms Overview](Platforms-Overview) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | IF1200 flight-mode terminology TBC |
+| [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Stub — content pending |
+| [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Stub — content pending |
+| [Standard Flight Procedure](Standard-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Validation Flight](Validation-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [QA Process](QA-Process) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [QC and Reporting](QC-and-Reporting) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Plot Delimitation](Plot-Delimitation) | Plot Protocols | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Data Folder Structure](Data-Folder-Structure) | Data Management | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Standard Data Products](Standard-Data-Products) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Ground-Based Platforms | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
 
 ## Summary
 

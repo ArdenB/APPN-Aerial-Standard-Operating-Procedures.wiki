@@ -4,6 +4,7 @@
 >
 > **Field EWG review status:** ⬜ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a></p>
 <p align="center">
   <a href="CALViS-Fieldbook"><img src="https://img.shields.io/badge/CALViS-6f901e" alt="CALViS" /></a>
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
