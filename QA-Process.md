@@ -14,6 +14,7 @@
 </p>
 
 
+
 > [!NOTE]
 > This document describes procedures for measuring the uncertainty of drone
 > flights. Initially this document focuses on the
@@ -144,41 +145,178 @@ updated to include this folder:
 > and almost always require the data to be reprocessed before they can be
 > resolved. Catching them early avoids wasted downstream work.
 
-APPN Positional QC is performed in four stages:
+APPN Positional QC is performed in three stages:
 
-1. **Field deployment** — place independent GCPs in the field during data
-   capture (see [Standard Flight](../../FlightDesign/StandardFlight) and
-   [Validation Flight](../../FlightDesign/ValidationFlight)). These GCPs are
-   independent of any points used during processing so they provide an
-   unbiased check.
-2. **Reference conversion** — convert the surveyed GCP coordinates into the
-   APPN standard format (geojson with `point_num`, X, Y, Z, CRS).
-3. **Observed point capture** — manually digitise a matched set of points
-   from the drone orthomosaic in QGIS, saved as `QC_GCP_points.geojson`
-   (see [Naming Conventions](#naming-conventions)). The `point_num` column
-   must match the surveyed CSV.
-4. **Accuracy reporting** — run the QA code at
-   <https://github.com/ArdenB/APPN_GenricFileStorage>
-   (`Code/DS02_DatasetQA/`) to generate a spatial accuracy report comparing
-   the observed (drone) and reference (surveyed) GCP locations. The report
-   produces per-point residuals and overall RMSE in X, Y, and Z.
+1. **[Field Data Collection](#field-data-collection)**
+2. **[Observed point capture](#observed-point-capture)**
+3. **[Accuracy reporting](#accuracy-reporting)**
+
+> The descriptions below show the procedure for the CALViS using GCPs. The
+> process for the GOBI is the same, but there is only the VNIR orthomosaic.
+> The same workflow can be used to produce shapefiles if preferred — just
+> choose *ESRI Shapefile* in place of *GeoJSON* in the format dropdown.
+
+For the CALViS, in the products folder of the completed GPRO you will find the
+`.tif` files:
+
+- `X__VNIR_Orthomosaic.rgb`
+- `X_SWIR_Orthomosaic.rgb`
+
+These are the RGB bands from the VNIR and SWIR files respectively. They can be
+easier to use than the full `.bin` files, though the procedure is the same.
+
+### Field Data Collection
 
 > [!IMPORTANT]
-> THINGS TODO/ Decide uponL 
-> The file locations of the observed
+> **TODO:** Name and details pending.
 
-### File paths
+Independent GCPs are placed in the field during data capture (see
+[Standard Flight](../../FlightDesign/StandardFlight) and
+[Validation Flight](../../FlightDesign/ValidationFlight)). These GCPs are
+independent of any points used during processing so they provide an unbiased
+check.
 
 
+The raw data from the GCP points should be saved in the `T0_raw/Vault` folder
+(location may change).
 
-If alternative GCP points (like Aeropoints) are placed in the field, another
-vector file should be created. This should be a points-only file and the
-points should match the centre of the panels. It should be saved as:
+   Formal path:
 
-`QC_GCP_points.geojson` (or `QC_GCP_points.shp`)
+   ```
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T0_raw/Vault/
+   ```
 
-The point name should be saved in a column called `point_num` and the number
-should match the point number in the matching CSV file.
+   Example:
+
+   ```
+   ./USYD_Narrabri/2025_SIFCal/2025IAWatson/CALVIS/20250825/run_00/T0_raw/Vault/
+   ```
+
+This data should then be convereted into the APPN standard format (geojson
+with `ID`, X, Y, Z, CRS). The exact process for doing this will depend on the
+exact GCP used (Aeropoint, Trimble, etc).
+
+> [!IMPORTANT]
+> **TODO:** Document the conversion process for each supported GCP type
+> (Aeropoint, Trimble, …).
+
+There are some common issues:
+- missmatched CRS between GCP coleection and data procesing. 
+- incorrect height data format e.g. GDA2020 ellipsoid and the Australian
+  Height Datum (AHD) — see Geoscience Australia's
+  [AUSGeoid2020 conversion tool](https://geodesyapps.ga.gov.au/ausgeoid2020)
+  for converting between ellipsoidal and AHD heights.
+- inconsistent ID names or duplicate points. Fix and remove.
+
+Once all the issues are fixed. The document should be saved as __TODO:
+
+   Formal path:
+
+   ```
+   ./{Node}/
+     {YYYY_ProjectDesc[_I|E][_Researcher][_org]}/
+     {YYYYSiteName[_F|C]}/
+     {SensorPlatform}/{YYYYMMDD}/run_XX/T1_proc/QC_data/QC_TODO:.geojson
+   ```
+
+   Example:
+
+   ```
+   ./USYD_Narrabri/2025_SIFCal/2025IAWatson/CALVIS/20250825/run_00/T1_proc/QC_data/QC_TODO:.geojson
+   ```
+
+
+### Observed point capture
+
+Manually digitise a matched set of points from the drone orthomosaic in QGIS
+and save them as `QC_GCP_points.geojson` (see
+[Naming Conventions](#naming-conventions)). The `GCP_name` column must match
+the names used in the field data.
+
+#### 1. Load the Data
+
+1. Load the SWIR and VNIR files into QGIS and run the following checks:
+   - Do the panels in the SWIR and VNIR overlap?
+   - Make note of the CRS.
+
+   ![VNIR at 50% opacity confirming panel overlap with SWIR; information panel showing CRS (EPSG:7855 – GDA2020 / MGA zone 54)](media/QA-Process/GCP_swir_vnir.png)
+
+   *Figure: The VNIR is set to 50% opacity to confirm the panels overlap with the
+SWIR. The information panel is open on the SWIR to confirm the CRS (EPSG:7855
+– GDA2020 / MGA zone 54). This CRS is for Roseworthy SA where this CALViS
+flight was collected.*
+
+Instead of transperency you can also turn one image on and off to confirm overlap is aceptable.
+
+If overlap is fine:
+
+ 2. Load the ground truth GPS data for your GCPs. Note that the ground truth data is loaded to making naming the annotations on the GRYFN data easier.
+
+
+   ![GCPs_groundtruth_overlay](media/QA-Process/GCP_img1.png)
+
+Here, is an example of the ground truth data points over the GCP from the CALVIS 
+![GCPs_groundtruth_overlay_zoom](media/QA-Process/GCP_img2.png)   
+
+#### 2. Create the Shapefile
+ 
+1. Navigate to **Layer → Create Layer → New Shapefile Layer**.
+
+The file name will be QC_GCP_points, Geomtry type is "points" and for field we delete the existing "ID" and replace it with GCP_name (Note: use Type "Text(string)")
+![GCPs_set_up_shapefile](media/QA-Process/GCP_img3.png) 
+
+2. Set the **File Name** to `QC_GCP_points.shp` 
+
+3. Set the **Geometry type** to *points*.
+
+4. Set the **CRS** to match your dataset.
+
+5. Add a single field — `GCP_name`:
+   - Select the pre-filled `id` field in the Fields list and click
+     **Remove Field** (bottom right) to remove it.
+   - Set `GCP_name` as an **Text(string)** 
+
+#### 3. Annotating the GCPs   
+
+To start annotating the GRYFN data: 
+1. Select `QC_GCP_points` in the **Layers** menu.
+2. Click the pencil icon (**Toggle Editing**).
+3. Click the points (**Add point feature**)
+
+![GCPs_editlayer](media/QA-Process/GCP_img4.png)
+
+4. Navigate to the centre of the GCP, left click and name the GCP appropriatly (the name needs to match your ground truth data). In the figure below the ground truth data is in Green and the Red dot is GRYFNS accuracy. 
+
+
+![GCPs_point_eg](media/QA-Process/GCP_img5.png)
+
+Do this for all relevent GCPs.
+
+#### 5. Save the data as a GeoJSON
+
+1. Right-click `QC_GCP_points` in the **Layers** menu → **Export → Save
+   Features As**.
+
+2. The presets are fine — just make sure the **File Name** is correct and in
+   the right folder (click the three dots to navigate). Make sure **Format** is GeoJSON and double-check the
+   **CRS**.
+
+![GCPs_export_json](media/QA-Process/GCP_img6.png)
+
+### Accuracy reporting
+
+Run the QA code at
+<https://github.com/ArdenB/APPN_GenricFileStorage>
+(`Code/DS02_DatasetQA/`) to generate a spatial accuracy report comparing the
+observed (drone) and reference (surveyed) GCP locations. The report produces
+per-point residuals and overall RMSE in X, Y, and Z.
+
+> [!IMPORTANT]
+> **TODO:** Write this section and include lots of info.
+
 
 ---
 
@@ -228,8 +366,9 @@ SWIR. The information panel is open on the SWIR to confirm the CRS (EPSG:7855
 flight was collected.*
 
 #### 2. Create the Vector Layer
+
 > [!IMPORTANT]
-> TODO: Richard please check and update this
+> **TODO:** Richard please check and update this section.
 
 
 1. Navigate to **Layer → Create Layer → New GeoPackage Layer…** for GeoJSON
