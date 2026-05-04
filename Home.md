@@ -125,7 +125,6 @@ reproducible, and trusted plant phenomics data._
 ### Quality Assurance
 
 - **[QA Process](QA-Process)**
-- **[QC and Reporting](QC-and-Reporting)**
 
 ### Plot Protocols
 
@@ -140,6 +139,7 @@ reproducible, and trusted plant phenomics data._
 - **[Processing Pipelines](Processing-Pipelines)**
 - **[Standard Data Products](Standard-Data-Products)**
 
-### Ground-Based Platforms
+### Background
 
+- **[QC and Reporting](QC-and-Reporting)**
 - **[Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)**

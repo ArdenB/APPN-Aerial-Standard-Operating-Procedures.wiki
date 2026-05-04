@@ -1,6 +1,6 @@
 # Quality Control and Reporting
 
-> **Locked revision 1.0** — published 2026-05-04. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/QCandReporting/QC_and_Reporting.md).
+> **Locked revision 1.0** — published 2026-05-04. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/QCandReporting/QC_and_Reporting.md).
 >
 > **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -22,7 +22,7 @@ The intent is to support transparency, informed use, and consistent reporting,
 rather than to present data products as error-free or universally applicable.
 
 For the operator-facing spectral and QGIS QC workflow used during routine data
-preparation, see [Aerial Data QC](../QAprocess/AerialDataQC.md).
+preparation, see [Aerial Data QC](../../QA/QAprocess/AerialDataQC.md).
 
 ---
 

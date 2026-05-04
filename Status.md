@@ -31,12 +31,12 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Standard Flight Procedure](Standard-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  |
 | [Validation Flight](Validation-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
 | [QA Process](QA-Process) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
-| [QC and Reporting](QC-and-Reporting) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
 | [Plot Delimitation](Plot-Delimitation) | Plot Protocols | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
 | [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [Standard Data Products](Standard-Data-Products) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
-| [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Ground-Based Platforms | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
+| [QC and Reporting](QC-and-Reporting) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
 
 ## Summary
 
