@@ -35,4 +35,4 @@
 ### External
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
 
-_Locked revision 1.0 — 2026-05-01_
+_Locked revision 1.0 — 2026-05-04_
