@@ -19,7 +19,7 @@
 - [QA Process](QA-Process)
 
 ### Plot Protocols
-- [Plot Delimitation](Plot-Delimitation)
+- [Plot Delineation](Plot-Delineation)
 
 ### Data Management
 - [Data Folder Structure](Data-Folder-Structure)
@@ -35,4 +35,4 @@
 ### External
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
 
-_Locked revision 1.0 — 2026-05-04_
+_Locked revision 1.0 — 2026-05-05_
