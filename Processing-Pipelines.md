@@ -24,7 +24,7 @@ deviations explicitly documented to maintain traceability and data integrity.
 
 The standard pipelines and the data products they output are detailed below.
 For a tabular summary of output formats, resolutions and software
-compatibility, see [Standard Data Products](../StandardDataProducts/Standard_Data_Products.md).
+compatibility, see [Standard Data Products](Standard-Data-Products).
 
 ---
 

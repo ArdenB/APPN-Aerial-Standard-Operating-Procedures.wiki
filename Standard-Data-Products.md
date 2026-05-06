@@ -21,7 +21,7 @@ formats, and software compatibility. By default, products are delivered in
 available tools**.
 
 For the pipelines that generate these products, see
-[Processing Pipelines](../ProcessingPipelines/Processing_Pipelines.md).
+[Processing Pipelines](Processing-Pipelines).
 
 ---
 

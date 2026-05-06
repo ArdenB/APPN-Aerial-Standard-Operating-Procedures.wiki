@@ -153,7 +153,7 @@ downstream pipelines can ingest them without trial-specific configuration.
 
 - **Primary format:** **GeoJSON** (`.geojson`) — a single, plain-text,
   self-contained file. See
-  [File Format — GeoJSON vs Shapefile](../../QA/QAprocess/AerialDataQC.md#file-format--geojson-vs-shapefile)
+  [File Format — GeoJSON vs Shapefile](QA-Process#file-format--geojson-vs-shapefile)
   in the Aerial Data QC protocol for the full rationale (single-file
   packaging, version-control friendliness, no field-name length or file
   size caps, open web-native standard).

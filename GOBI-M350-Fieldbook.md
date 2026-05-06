@@ -16,10 +16,10 @@
 
 For a high-level description of the GOBI sensor package and how it sits
 alongside the other APPN platforms, see the
-[Platforms Overview](../PlatformsOverview/Platforms_Overview.md).
+[Platforms Overview](Platforms-Overview).
 
 For the GOBI fieldbook covering the Inspired Flight IF1200A, see
-[GOBI IF1200 Fieldbook](../GOBI/GOBI_IF1200_FieldBook.md).
+[GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook).
 
 This fieldbook provides a standardised operational guide for APPN GOBI UAV
 deployments **on the DJI M350**, supporting safe flight operations,
@@ -424,7 +424,7 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
    ```
 
 7. Standard QA process should be performed following
-   [this guide](../../QA/QAprocess/AerialDataQC.md).
+   [this guide](QA-Process).
 
 ---
 

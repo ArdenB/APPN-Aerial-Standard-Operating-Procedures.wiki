@@ -28,10 +28,10 @@
 > performing any QC, make sure you understand which targets were placed in
 > the field by reading the relevant flight protocol:
 >
-> - [Standard Flight](../../FlightDesign/StandardFlight/Standard_Flight.md)
+> - [Standard Flight](Standard-Flight)
 >   — routine APPN data-collection flight; defines the baseline panel and
 >   GCP layout used for ELM and positional QC.
-> - [Validation Flight](../../FlightDesign/ValidationFlight/Validation_Flight.md)
+> - [Validation Flight](Validation-Flight)
 >   — extended flight that adds additional validation panels, GCPs, and
 >   (in future) LiDAR calibration targets used by the spectral, positional,
 >   and LiDAR QC sections below.
