@@ -1,6 +1,6 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-05. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.0** — published 2026-05-06. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -72,7 +72,7 @@ analysis across APPN operations.
 - [ ] **Ground reference kit**
   - [ ] Reflectance calibration panels (11%, 30%, 56%, 82%)
   - [ ] Calibration validation panels (20%, 45%)
-  - [ ] >2 × Propeller Aeropoints or other ground control points (GCPs) + RTK GNSS system
+  - [ ] 5 × Propeller Aeropoints or other ground control points (GCPs) + RTK GNSS system (or more)
   - [ ] 2 × folding tables to elevate panels
 - [ ] **Accessories**
   - [ ] Safety gear (signage and high-vis vests)

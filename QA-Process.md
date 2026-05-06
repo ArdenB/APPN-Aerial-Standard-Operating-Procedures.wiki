@@ -1,6 +1,6 @@
 # APPN – Aerial Data QC Protocols
 
-> **Locked revision 1.0** — published 2026-05-05. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/QAprocess/AerialDataQC.md).
+> **Locked revision 1.0** — published 2026-05-06. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/QAprocess/AerialDataQC.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -63,8 +63,8 @@ These file-format, naming, and storage rules apply to every QC process
 
 > [!IMPORTANT]
 > **GeoJSON (`.geojson`) is the preferred format** for all QC vector data,
-> though shapefiles (`.shp`) are also supported by the QA code at
-> <https://github.com/ArdenB/APPN_GenricFileStorage>.
+> though shapefiles (`.shp`) are also supported by the QA and plot 
+> extraction code  <https://github.com/ArdenB/APPN_GenricFileStorage>.
 >
 > GeoJSON is preferred because:
 >
