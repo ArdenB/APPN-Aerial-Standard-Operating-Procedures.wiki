@@ -38,6 +38,9 @@ For a tabular summary of output formats, resolutions and software
 compatibility, see
 [Standard Data Products](Standard-Data-Products).
 
+For additional infomation about all steps in this document, see the 
+[Gryfn Documentation](https://gryfn.gitbook.io/gryfn-software/documentation/quick-start-guide)
+
 > [!IMPORTANT]
 > **Document status — work in progress.**
 > This page is a draft and requires further revision before it can be
