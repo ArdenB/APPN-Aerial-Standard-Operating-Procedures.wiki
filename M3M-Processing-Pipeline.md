@@ -1,6 +1,6 @@
 # M3M Processing Pipeline
 
-> **Locked revision 1.0** — published 2026-05-07. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/M3MPipeline/M3M_Processing_Pipeline.md).
+> **Locked revision 1.0** — published 2026-05-08. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/M3MPipeline/M3M_Processing_Pipeline.md).
 >
 > **Field EWG review status:** ⬜ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 

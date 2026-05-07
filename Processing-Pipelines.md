@@ -1,6 +1,6 @@
 # Processing Pipelines
 
-> **Locked revision 1.0** — published 2026-05-07. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
+> **Locked revision 1.0** — published 2026-05-08. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -38,7 +38,7 @@ For a tabular summary of output formats, resolutions and software
 compatibility, see
 [Standard Data Products](Standard-Data-Products).
 
-For additional infomation about all steps in this document, see the 
+For additional information about all steps in this document, see the 
 [Gryfn Documentation](https://gryfn.gitbook.io/gryfn-software/documentation/quick-start-guide)
 
 > [!IMPORTANT]

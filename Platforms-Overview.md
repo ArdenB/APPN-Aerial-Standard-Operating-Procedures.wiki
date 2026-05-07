@@ -1,6 +1,6 @@
 # APPN Field Platforms Overview
 
-> **Locked revision 1.0** — published 2026-05-07. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/PlatformsOverview/Platforms_Overview.md).
+> **Locked revision 1.0** — published 2026-05-08. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/PlatformsOverview/Platforms_Overview.md).
 >
 > **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 

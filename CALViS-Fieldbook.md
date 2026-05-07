@@ -1,6 +1,6 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-07. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.0** — published 2026-05-08. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -365,7 +365,7 @@ analysis across APPN operations.
 1. Place the lens cap on the sensor.
 2. Toggle **Dark Reference**.
 3. Click **Start**.
-   - You should hear two clicks, signaling that the dark reference is
+   - You should hear two clicks, signalling that the dark reference is
      complete.
 
 #### Setting Flight Parameters

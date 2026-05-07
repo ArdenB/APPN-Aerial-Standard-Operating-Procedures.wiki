@@ -1,6 +1,6 @@
 # Validation Flight Procedure
 
-> **Locked revision 1.0** — published 2026-05-07. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/ValidationFlight/Validation_Flight.md).
+> **Locked revision 1.0** — published 2026-05-08. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/ValidationFlight/Validation_Flight.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -152,7 +152,7 @@ This protocol is organised into two parts:
 > from each edge of the planned polygon.
 >
 > See the
-> [Standard Flight Procedure background section](Standard-Flight#background-and-common-ellments-of-all-standard-flights)
+> [Standard Flight Procedure background section](Standard-Flight#background-and-common-elements-of-all-standard-flights)
 > for the full rationale and the recommended ~10% inset.
 
 ### Site selection
