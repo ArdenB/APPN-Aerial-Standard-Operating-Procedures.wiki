@@ -108,9 +108,14 @@ reproducible, and trusted plant phenomics data._
 
 - 📋 **[Document review status](Status)** — Field EWG progress tracker for every protocol.
 
-### Sensor Fieldbooks
+### Background
 
 - **[Platforms Overview](Platforms-Overview)**
+- **[QC and Reporting](QC-and-Reporting)**
+- **[Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)**
+
+### Sensor Fieldbooks
+
 - **[CALViS Fieldbook](CALViS-Fieldbook)**
 - **[GOBI M350 Fieldbook](GOBI-M350-Fieldbook)**
 - **[GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook)**
@@ -138,8 +143,3 @@ reproducible, and trusted plant phenomics data._
 
 - **[Processing Pipelines](Processing-Pipelines)**
 - **[Standard Data Products](Standard-Data-Products)**
-
-### Background
-
-- **[QC and Reporting](QC-and-Reporting)**
-- **[Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)**

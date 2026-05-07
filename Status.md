@@ -22,7 +22,9 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 
 | Document | Category | Status | Drafted | EWG feedback | Modified | Approved | Adopted | Notes |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | --- |
-| [Platforms Overview](Platforms-Overview) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Platforms Overview](Platforms-Overview) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [QC and Reporting](QC-and-Reporting) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Background document - not a protocol. No Approval needed |
+| [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
 | [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
@@ -35,8 +37,6 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [Standard Data Products](Standard-Data-Products) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Background document - not a protocol |
-| [QC and Reporting](QC-and-Reporting) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Background document - not a protocol. No Approval needed |
-| [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
 
 ## Summary
 

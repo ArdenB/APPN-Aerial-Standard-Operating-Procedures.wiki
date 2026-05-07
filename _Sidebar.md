@@ -3,8 +3,12 @@
 - [Home](Home)
 - [Document status](Status)
 
-### Sensor Fieldbooks
+### Background
 - [Platforms Overview](Platforms-Overview)
+- [QC and Reporting](QC-and-Reporting)
+- [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)
+
+### Sensor Fieldbooks
 - [CALViS Fieldbook](CALViS-Fieldbook)
 - [GOBI M350 Fieldbook](GOBI-M350-Fieldbook)
 - [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook)
@@ -27,10 +31,6 @@
 ### Processing & Data Products
 - [Processing Pipelines](Processing-Pipelines)
 - [Standard Data Products](Standard-Data-Products)
-
-### Background
-- [QC and Reporting](QC-and-Reporting)
-- [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)
 
 ### External
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
