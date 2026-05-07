@@ -6,6 +6,7 @@
 ### Background
 - [Platforms Overview](Platforms-Overview)
 - [QC and Reporting](QC-and-Reporting)
+- [Standard Data Products](Standard-Data-Products)
 - [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)
 
 ### Sensor Fieldbooks
@@ -33,9 +34,9 @@
 - [Processing Pipelines](Processing-Pipelines)
 - [M3M Processing Pipeline](M3M-Processing-Pipeline)
 - [HiRes Processing Pipeline](HiRes-Processing-Pipeline)
-- [Standard Data Products](Standard-Data-Products)
 
 ### External
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
+- [Gryfn Gitbook](https://gryfn.gitbook.io/)
 
 _Locked revision 1.0 — 2026-05-07_

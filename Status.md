@@ -24,6 +24,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | --- |
 | [Platforms Overview](Platforms-Overview) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
 | [QC and Reporting](QC-and-Reporting) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Background document - not a protocol. No Approval needed |
+| [Standard Data Products](Standard-Data-Products) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Background document - not a protocol |
 | [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Background | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Placeholder — formal protocols TBD |
 | [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
@@ -39,7 +40,6 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [M3M Processing Pipeline](M3M-Processing-Pipeline) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [HiRes Processing Pipeline](HiRes-Processing-Pipeline) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
-| [Standard Data Products](Standard-Data-Products) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | Background document - not a protocol |
 
 ## Summary
 

@@ -112,6 +112,7 @@ reproducible, and trusted plant phenomics data._
 
 - **[Platforms Overview](Platforms-Overview)**
 - **[QC and Reporting](QC-and-Reporting)**
+- **[Standard Data Products](Standard-Data-Products)**
 - **[Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental)**
 
 ### Sensor Fieldbooks
@@ -145,4 +146,3 @@ reproducible, and trusted plant phenomics data._
 - **[Processing Pipelines](Processing-Pipelines)**
 - **[M3M Processing Pipeline](M3M-Processing-Pipeline)**
 - **[HiRes Processing Pipeline](HiRes-Processing-Pipeline)**
-- **[Standard Data Products](Standard-Data-Products)**
