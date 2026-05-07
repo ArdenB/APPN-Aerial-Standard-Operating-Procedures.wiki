@@ -130,6 +130,7 @@ reproducible, and trusted plant phenomics data._
 ### Quality Assurance
 
 - **[QA Process](QA-Process)**
+- **[Spectral Panel Cleaning and Calibration](Spectral-Panel-Cleaning-and-Calibration)**
 
 ### Plot Protocols
 
@@ -142,4 +143,6 @@ reproducible, and trusted plant phenomics data._
 ### Processing & Data Products
 
 - **[Processing Pipelines](Processing-Pipelines)**
+- **[M3M Processing Pipeline](M3M-Processing-Pipeline)**
+- **[HiRes Processing Pipeline](HiRes-Processing-Pipeline)**
 - **[Standard Data Products](Standard-Data-Products)**
