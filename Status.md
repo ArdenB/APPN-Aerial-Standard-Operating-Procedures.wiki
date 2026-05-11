@@ -30,7 +30,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
-| [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
+| [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-ewg%20feedback-yellow" alt="status: ewg feedback" /></a> | ✅ | ✅ | ⬜ | ⬜ | ⬜ | Currently getting EWG Feedback |
 | [Standard Flight Procedure](Standard-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [Validation Flight](Validation-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-ewg%20feedback-yellow" alt="status: ewg feedback" /></a> | ✅ | ✅ | ⬜ | ⬜ | ⬜ |  |
 | [QA Process](QA-Process) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
@@ -44,8 +44,8 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 ## Summary
 
 - Documents tracked: **18**
-- Drafted: **13 / 18**
-- EWG feedback: **8 / 18**
+- Drafted: **14 / 18**
+- EWG feedback: **9 / 18**
 - Modified: **7 / 18**
 - Approved: **1 / 18**
 - Adopted: **1 / 18**
