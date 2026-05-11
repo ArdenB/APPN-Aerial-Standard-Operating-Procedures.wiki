@@ -39,4 +39,4 @@
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
 - [Gryfn Gitbook](https://gryfn.gitbook.io/)
 
-_Locked revision 1.0 — 2026-05-08_
+_Locked revision 1.0 — 2026-05-11_
