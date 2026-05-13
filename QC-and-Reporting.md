@@ -1,6 +1,6 @@
 # Quality Control and Reporting
 
-> **Locked revision 1.0** — published 2026-05-11. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/QCandReporting/QC_and_Reporting.md).
+> **Locked revision 1.0** — published 2026-05-13. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/QCandReporting/QC_and_Reporting.md).
 >
 > **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 

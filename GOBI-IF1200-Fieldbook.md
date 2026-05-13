@@ -1,6 +1,6 @@
 # APPN – GOBI IF1200 Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-11. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_IF1200_FieldBook.md).
+> **Locked revision 1.0** — published 2026-05-13. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_IF1200_FieldBook.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -176,6 +176,12 @@ operations.
    field to ensure geometric calibration. GCPs should be located next to
    calibration panels, ensuring they are in alternate flight lines.
    (TO DO: ADD STANDARD FLIGHT LAYOUT md)
+
+   > [!NOTE]
+   > 🖼️ **Image needed (diagram):** Embed or cross-link the calibration
+   > panel + 5-GCP layout diagram from the
+   > [Standard Flight Procedure](Standard-Flight#background-and-common-elements-of-all-standard-flights)
+   > so GOBI IF1200 operators have an in-doc visual reference.
    - Both the calibration and validation panels should be placed on level
      folding tables to avoid dirt, reduce angle, and reduce spectral
      spillover. Keeping them level is important.
