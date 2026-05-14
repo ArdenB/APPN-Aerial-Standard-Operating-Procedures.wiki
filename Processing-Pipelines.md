@@ -1,6 +1,6 @@
 # Processing Pipelines
 
-> **Locked revision 1.0** — published 2026-05-13. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
+> **Locked revision 1.0** — published 2026-05-14. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -52,13 +52,6 @@ For additional information about all steps in this document, see the
 > - [ ] Add the GOBI standard processing walkthrough (currently outputs only).
 > - [ ] Automate handling of GNSS `.TO4` files in the raw-data formatting
 >       step.
->
-> **Figures to produce** (see master list in [`/IMAGE_TODO.md`](../../../IMAGE_TODO.md))
-> - [ ] **Screenshots** — GOBI standard pipeline walkthrough: GPT
->       polygon import, exposure setting, ELM panel selection, and
->       pipeline submission (matching the level of detail used in the
->       CALViS section above)
->       (see [GOBI — Standard Processing Pipeline](#-gobi--standard-processing-pipeline)).
 
 ---
 
@@ -286,12 +279,155 @@ The GOBI standard processing pipeline is defined by
 > The GOBI standard processing walkthrough is **TODO**. The outputs of the
 > standard GOBI pipeline are documented below.
 
-> [!NOTE]
-> 🖼️ **Image needed (screenshots):** Step-by-step screenshot sequence
-> of the GRYFN Processing Tool (GPT) workflow for GOBI processing —
-> polygon import, exposure setting, ELM panel selection, and pipeline
-> submission — matching the level of detail used in the CALViS section
-> above.
+The GOBI processing worflow is very similar to the CALViS. The main difference is that there is no SWIR but there is RGB data. 
+
+### 1. Configure GPT defaults
+
+Repeated to make sure double checking is done
+
+Before processing any data, configure GPT so that it uses the correct
+radiometric calibration files and points to the correct panel target files.
+
+![GPT defaults dialog showing radiometric calibration and reflectance target paths](media/Processing-Pipelines/GPT_defaults.png)
+
+#### Sensor identification (boresight calibration)
+
+Each GOBI unit has a unique sensor identifier embedded in the boresight
+calibration filename. The naming convention is:
+
+**Example:** `20241008_GOBI2405-APPN3_SystemCal.yml`
+
+Where `APPN3` is the USYD sensor number; each GOBI unit is assigned its own
+unique number.
+
+
+> [!IMPORTANT]
+> When processing data, you **must** verify that the sensor number in the
+> boresight calibration file matches the sensor used for data collection.
+
+#### Radiometric calibration files
+
+Each sensor has an associated set of radiometric calibration files supplied
+by GRYFN.
+
+> [!IMPORTANT]
+> Verify that the **Radiometric Calibration Location** parameter in GPT
+> points to the correct calibration files for your specific sensor(s).
+
+#### Reflectance target values
+
+The Empirical Line Method (ELM) requires accurate reflectance target values
+for the calibration panels.
+
+- Four (4) calibration panels are used for the ELM process.
+- Each panel has specific, measured target reflectance values.
+- These values are unique to your panel set.
+
+> [!IMPORTANT]
+> Ensure the **Reflectance Target Location** parameter references the
+> correct target values that correspond to your specific calibration
+> panels.
+
+### 2. Format the raw data
+
+The example CALViS flight used here is `run_00`, a flight from USYD.
+
+A complete CALViS dataset has four key components — **VNIR, RGB, LiDAR,
+and GNSS** — and these must be arranged correctly before a working graw
+can be bundled. The raw data folder will look like this:
+
+![Example CALViS RAW folder layout showing VNIR, SWIR, LiDAR and GNSS components](media/Processing-Pipelines/gobi_raw_files.png)
+
+### 3. Create the graw bundle
+
+#### Pre-bundle checks
+
+Before each graw, confirm you have:
+
+- [ ] System calibration file (matching the sensor used).
+- [ ] Radiometric calibration files.
+- [ ] Reflectance target file.
+
+![UOA calibration paths](media/Processing-Pipelines/GOBI_gen_settigs_usyd.png)
+
+### Note here we switched from UOA to USYD
+
+#### Bundling steps
+
+1. **Set the system calibration file** to match the sensor you are using.
+
+   ![GPT system calibration selection dialog](media/Processing-Pipelines/GOBI_bore_gpt.png)
+
+2. **Choose the raw data path.**
+
+   ![GPT raw data path selection](media/Processing-Pipelines/GOBI_raw_path_graw.png)
+
+3. **Click *Next*** to view the optional parameters.
+
+   ![GPT bundling optional parameters dialog](media/Processing-Pipelines/optional.png)
+
+   > [!NOTE]
+   > Unless you have a specific reason to set an extent, **leave it
+   > blank** — data can be cropped to the hyperspectral capture area
+   > later, which is ideal for most standard flights. Other fields here
+   > are also optional.
+
+4. **Click *Next***. Give the bundle a logical name and save it under
+   `T0_raw`.   
+
+    ![Save graw dialog with bundle named and saved under T0_raw](media/Processing-Pipelines/name_gobi_bundle.png)
+
+5. **Click *Create bundle***.   
+
+### 4. Load the GOBI_standard_pipeline
+
+Import the standard GOBI pipeline YAML
+([`Calvis_standard_pipeline_v1.0.yaml`](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/yaml/Gobi_standard_pipeline_v1.0.yaml))
+
+1. Open the pipelines manager.
+
+   ![GPT pipelines manager — step 1 of upload](media/Processing-Pipelines/pipe1.png)
+
+
+2. Import the `Gobi_standard_pipeline` YAML.
+
+   ![GPT pipeline import dialog — step 2 of upload](media/Processing-Pipelines/load_gobi_pipeline.png)   
+
+ 3. Confirm the imported pipeline is listed.
+
+   ![GPT pipelines manager showing imported Calvis_standard_pipeline — step 3 of upload](media/Processing-Pipelines/GOBI_std_save.png)  
+
+### 5. Run the pipeline on a graw
+
+1. Select **New Job** and choose **Gobi_std** from the pipelines list.
+   Choose your graw, name your gpro, and set the gpro output location.   
+
+    ![New job dialog: graw selection and gpro output path](media/Processing-Pipelines/gobi_gpro_step1_setgraw_and_gpro.png)
+
+   > [!IMPORTANT]
+   > The gpro **must** be saved under `T1_proc`.  
+
+2. Configure GNSS processing. 
+
+   ![GNSS processing configuration dialog](media/Processing-Pipelines/GOBI_GNSS_CRS.png)
+
+   > [!CAUTION]
+   > Double-check your **Datum**, **Grid**, and **Zone** before
+   > continuing. Errors here propagate through every downstream product.  
+
+  There is no PPRTX option for GOBI.  
+  
+  3. Load the reflectance target files. For this example flight we use the
+   UOA panel target files.
+
+   ![Reflectance target file selection — USYD panels](media/Processing-Pipelines/gobi_usyd_targets.png)
+
+   4. **VNIR ELM.** Cycle through the images until you find the four panels,
+   then click **Draw target bounds**. (note explained in greater detail in the CALViS steps above)
+
+   ![Selecting a VNIR ELM target panel](media/Processing-Pipelines/GOBI_ELM.png)
+   
+
 
 ### GOBI outputs
 
