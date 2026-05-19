@@ -35,7 +35,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Validation Flight](Validation-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
 | [QA Process](QA-Process) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
 | [Spectral Panel Cleaning and Calibration](Spectral-Panel-Cleaning-and-Calibration) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
-| [Plot Delineation](Plot-Delineation) | Plot Protocols | <a href="Status"><img src="https://img.shields.io/badge/status-drafted-orange" alt="status: drafted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |  |
+| [Plot Delineation](Plot-Delineation) | Plot Protocols | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
 | [M3M Processing Pipeline](M3M-Processing-Pipeline) | Processing & Data Products | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
@@ -45,7 +45,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 
 - Documents tracked: **18**
 - Drafted: **14 / 18**
-- EWG feedback: **9 / 18**
-- Modified: **9 / 18**
-- Approved: **8 / 18**
+- EWG feedback: **10 / 18**
+- Modified: **10 / 18**
+- Approved: **9 / 18**
 - Adopted: **1 / 18**
