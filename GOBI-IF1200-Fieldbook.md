@@ -1,6 +1,6 @@
 # APPN – GOBI IF1200 Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-19. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_IF1200_FieldBook.md).
+> **Locked revision 1.0** — published 2026-05-20. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_IF1200_FieldBook.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 

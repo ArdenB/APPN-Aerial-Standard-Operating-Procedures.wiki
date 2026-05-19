@@ -1,6 +1,6 @@
 # Ground-Based Phenotyping and Environmental Platforms
 
-> **Locked revision 1.0** — published 2026-05-19. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/PhenotypingAndEnvironmental/Ground_Phenotyping_and_Environmental.md).
+> **Locked revision 1.0** — published 2026-05-20. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/PhenotypingAndEnvironmental/Ground_Phenotyping_and_Environmental.md).
 >
 > **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
