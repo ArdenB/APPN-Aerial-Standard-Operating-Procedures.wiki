@@ -32,7 +32,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ | Currently getting EWG Feedback |
 | [Standard Flight Procedure](Standard-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
-| [Validation Flight](Validation-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
+| [Validation Flight](Validation-Flight) | Flight Design | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ |  |
 | [QA Process](QA-Process) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
 | [Spectral Panel Cleaning and Calibration](Spectral-Panel-Cleaning-and-Calibration) | Quality Assurance | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [Plot Delineation](Plot-Delineation) | Plot Protocols | <a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a> | ✅ | ✅ | ✅ | ✅ | ⬜ |  |
@@ -47,5 +47,5 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 - Drafted: **14 / 18**
 - EWG feedback: **10 / 18**
 - Modified: **10 / 18**
-- Approved: **9 / 18**
+- Approved: **8 / 18**
 - Adopted: **1 / 18**
