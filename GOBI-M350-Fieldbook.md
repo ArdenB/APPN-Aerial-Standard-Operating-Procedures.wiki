@@ -1,6 +1,6 @@
 # APPN – GOBI M350 Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-20. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_M350_FieldBook.md).
+> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/GOBI/GOBI_M350_FieldBook.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -92,7 +92,7 @@ confidence in downstream data analysis across APPN operations.
   - [ ] 1 x Calibration validation panels (20%, 45%)
   - [ ] 5 × Propeller Aeropoints or other ground control points (GCPs) and/or RTK GNSS system 
   - [ ] 2 × folding tables to elevate panels
-  - [ ] *If over 50 km from CORS base station*, a portable RTK base station
+  - [ ] *If over 30 km from a single CORS base station*, a portable RTK base station
         ([link to GRYFN gitbook](https://gryfn.gitbook.io/gryfn-operations/operations/base-station-availability))
 - [ ] **Accessories**
   - [ ] Safety gear (signage and high-vis vests)
@@ -371,6 +371,12 @@ confidence in downstream data analysis across APPN operations.
    hyperspectral data later due to its size.
 8. Clear data directories after download and backup to avoid filling the
    500 GB SSD.
+
+- Gryfn Processing Tool v1.94 and greater can query the sensor directly with
+  the new firmware and so can be used to offload the data. In some cases
+  where the drone is powered off too quickly after stopping the mission the
+  GNSS data may be absent. This can be recovered by connecting directly to
+  the SBG via FTP — instructions for connection below.
 
 ### Data storage, processing & validation
 

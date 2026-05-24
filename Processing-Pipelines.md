@@ -1,6 +1,6 @@
 # Processing Pipelines
 
-> **Locked revision 1.0** — published 2026-05-20. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
+> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -105,7 +105,9 @@ unique number.
 #### Radiometric calibration files
 
 Each sensor has an associated set of radiometric calibration files supplied
-by GRYFN.
+by GRYFN. The radiometric calibration folder contains subfolders; it is
+recommended to remove the `.nuc` folder and keep the `.raw` folder to prevent
+the Gryfn Processing Tool from grabbing the wrong files.
 
 > [!IMPORTANT]
 > Verify that the **Radiometric Calibration Location** parameter in GPT
