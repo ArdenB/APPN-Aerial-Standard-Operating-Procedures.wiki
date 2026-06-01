@@ -1,6 +1,6 @@
 # Standard Flight Procedure
 
-> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
+> **Locked revision 1.00** — published 2026-06-02. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
 >
 > **This document last changed in revision 1.00.**
 >
