@@ -1,10 +1,12 @@
 # APPN – Plot Delineation
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/PlotProtocols/PlotDelineation/Plot_Delineation.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/PlotProtocols/PlotDelineation/Plot_Delineation.md).
 >
-> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
+> **This document last changed in revision 1.00.**
+>
+> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
-<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a></p>
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a></p>
 <p align="center">
   <a href="CALViS-Fieldbook"><img src="https://img.shields.io/badge/CALViS-6f901e" alt="CALViS" /></a>
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
@@ -32,23 +34,17 @@ analysis across APPN trials.
 ---
 
 > [!IMPORTANT]
-> **Document status — work in progress.**
-> This protocol is a draft and requires further revision before it can
-> be considered final. The points below capture the state of each
-> section after the **APPN Field EWG plot-delineation meeting**.
-> A small working group has reviewed the this document
-> 
->
-> **⚠️ Still outstanding — Field EWG follow-ups:**
->
-> **Methods** (see [Methods](#methods))
-> - [ ] **Mickey to write the GPT plot-creation tool** (becomes
->       Method 3, replacing the previous "GRYFN plot tool" placeholder).
-> - [ ] **FIELDimageR meeting with Bipul and Mickey** — still TBC;
->       outcomes to be folded back into
->       [Method 1](#method-1-fieldimager-qgis).
-> - [ ] For the **Omega** platform, capture **vegetation width** in
->       trial metadata so it can be used to set track width.
+> **Document status — methods under cross-validation.**
+> The APPN plot delineation standard and the three supported methods
+> below reflect the decisions made at the **APPN Field EWG
+> plot-delineation meeting**. **Zeljana Grbovic** is currently testing
+> whether all three methods
+> ([FIELDimageR](#method-1-fieldimager-qgis),
+> [DPIRD Field Mapping Tool](#method-2-dpird-field-mapping-tool), and
+> [GPT plot creation tool](#method-3-gpt-plot-creation-tool)) produce
+> consistent results. Parts of this protocol may change depending on
+> the outcome of that testing, which is tracked in the
+> [future-release backlog](../../../TODO_FUTURE.md).
 
 ---
 
@@ -83,7 +79,6 @@ reflected inline; outstanding follow-ups are flagged in the
   - [Method 1: FIELDimageR (QGIS)](#method-1-fieldimager-qgis)
   - [Method 2: DPIRD Field Mapping Tool](#method-2-dpird-field-mapping-tool)
   - [Method 3: GPT plot creation tool](#method-3-gpt-plot-creation-tool)
-    — to be written by Mickey.
 
 ---
 
@@ -690,12 +685,10 @@ the resulting shapefile must satisfy the
 [APPN Plot Shapefile Standard](#appn-plot-shapefile-standard) above.
 
 - [Method 1: FIELDimageR (QGIS)](#method-1-fieldimager-qgis)
-  — follow-up meeting with **Bipul and Mickey** is still TBC; outcomes
-  to be folded back into this section.
 - [Method 2: DPIRD Field Mapping Tool](#method-2-dpird-field-mapping-tool)
 - [Method 3: GPT plot creation tool](#method-3-gpt-plot-creation-tool)
-  — **to be written by Mickey** (replaces the previous "GRYFN plot
-  tool" placeholder).
+  — GRYFN Plot Extraction Tool workflow (replaces the previous "GRYFN
+  plot tool" placeholder).
 
 ---
 
@@ -1011,14 +1004,192 @@ Detailed installation instruction and documentation: [DPIRD Field Mapping Tool D
 
 ## Method 3: GPT plot creation tool
 
-> [!IMPORTANT]
-> **TODO — Mickey to write.** This section will document the
-> GRYFN Processing Tool (GPT) plot-creation workflow as the third
-> supported APPN method. Replaces the previous placeholder
-> *"GRYFN plot tool — TODO"*.
+The GRYFN Plot Extraction Tool is software that automatically generates
+plot boundary files for agricultural research trials. This procedure
+describes the complete workflow from project creation to final GeoJSON
+export.
+
+Official wiki:
+[https://gryfn.gitbook.io/gryfn-software/gryfn-plot-extraction-tool](https://gryfn.gitbook.io/gryfn-software/gryfn-plot-extraction-tool).
+
+### Step 1 — Install the Software
+
+Download and install the GRYFN Plot Extraction Tool from the official
+website. The licence is required from GRYFN.
+
+### Step 2 — Create a New Project
+
+Click **New Project**. A new window will open. Complete the following
+fields:
+
+- **Output prefix:** Enter a project name.
+- **Output path:** Define the folder where outputs will be saved. For
+  example:
+  `Q:\Adelaide\2025_SIFOzBarley\Roseworthy\Documentation\Plot_Layout`
+- **Image layers:** Add one or more image layers. Supported types
+  include LiDAR DSM, high-resolution RGB mosaic, VNIR orthomosaic, and
+  SWIR orthomosaic.
+- **Base map:** Select one layer as the base map. The VNIR orthomosaic
+  is recommended due to its smaller file size. Click **Load**.
+- **Extent:** Click **Create**. A polygon with four corners will appear
+  on the map. Click and drag each corner to define the site boundary.
+
+> [!NOTE]
+> Right-click the map to pan, and scroll the mouse wheel to zoom in and
+> out.
+
+- **Field name:** Enter a name for the field.
+- **Unit:** Ensure this is set to **Metric**.
+- **Plot dimensions:** Enter the range count, row count, plot length,
+  and plot width.
+- **Segments per Plot:** If plots contain two or more treatment zones,
+  enter the number of segments. Otherwise, leave it as default: `1`.
+
+Click **OK** to close the window, then click **Open Project** to load
+the YAML project file you just created.
+
+![New Project window in the GRYFN Plot Extraction Tool](media/Plot-Delineation/image_1.jpg)
+
+### Step 3 — Create the Plots
+
+There are two methods for creating plots: manual and automatic. Both
+are described below. Choose the method that best suits your data and
+field conditions.
+
+#### Option A — Manual Plot Creation
+
+This method creates plots with a uniform size and spacing. It is best
+suited for uniformly planted trials with accurately captured
+orthomosaic imagery.
+
+- Click **Manual Plot Creation** in the GRYFN Plot Extraction Tool.
+- Load the base map (e.g. VNIR orthomosaic) and click **Load**. The map
+  will display with a set of slim plot polygons overlaid, which will
+  need to be adjusted.
+- **Plot dimensions:** Enter the plot length and width. Apply standard
+  buffer values (e.g. a 4 m × 1.5 m plot uses a 3.4 m × 1.1 m analysis
+  area).
+- **Gap size:** Enter the gap between plots with the appropriate buffer
+  added. Examples:
+  - Range gap of 2 m: gap = 2 + 0.3 + 0.3 = 2.6 m
+  - Row gap of 0.2 m: gap = 0.2 + 0.4 + 0.4 = 1.0 m
+- **Rotation:** Enter a rotation angle to align the plot grid with the
+  map. Use the up and down arrow keys for fine adjustments.
+- **Position:** Use the **Move**, **Up**, **Down**, **Left**, and
+  **Right** controls to align the plot grid with the map.
+- Once the plot locations are satisfactory, click **Export Plots**,
+  then click **OK**.
+
+![Manual plot creation — adjusted plot grid](media/Plot-Delineation/image_2.jpg)
+
+> [!NOTE]
+> Minor manual adjustment in QGIS or ArcGIS may be required after
+> export. Not all plots are perfectly planted, and GPS drift between
+> flight lines during image collection can introduce small positional
+> offsets.
+
+#### Option B — Automatic Plot Extraction
+
+This method detects plot boundaries automatically using vegetation
+indices and gap detection.
+
+- Click **Plot Extraction** in the GRYFN Plot Extraction Tool.
+- Select the VNIR Orthomosaic as the map and click **Load**.
+- Use the default values for detection cell size and click **OK**.
+- Select a vegetation index for detection. Both GLI and NGRDI generally
+  produce reliable results.
+- A map rotated to vertical or horizontal orientation will appear.
+  Based on the rotation applied, select whether the row direction is
+  vertical or horizontal. Select **Gaps** as the row detection option.
+- **Minimum spacing:** Enter the minimum plot dimension (e.g. for a
+  1.5 m row, enter 1.4 m to avoid missed detections).
+- Click **Detect Rows/Alleys**. A grid will appear on the map.
+
+![Detected rows and alleys overlaid on the map](media/Plot-Delineation/image_3.jpg)
+
+- Verify that the correct number of rows and alleys are present. Extra
+  rows or alleys at the edges can be removed by selecting them and
+  clicking **Delete Selected Item**. Missing lines can be added and
+  dragged to the correct position.
+
+
+
+- Click **Export Plots**, then click **OK**.
+![Reviewing and editing the detected rows and alleys](media/Plot-Delineation/image_4.jpg)
+
+
+#### Plot-Based Refinement (Automatic Method Only)
+
+After automatic extraction, an additional refinement step is required:
+
+- Click **Plot-based Refinement** in the GRYFN Plot Extraction Tool.
+- Load the map and select a vegetation index.
+- Load the input plot file from:
+  `project_name\plot_extraction\project_name_plots_for_refinement.geojson`
+- Enter the segment width and length, using standard buffer values.
+- Click **Refine and Export**.
+- Review the output plots to confirm no plots are missing or
+  incorrectly positioned, then click **OK**.
+
+  ![Exported plots from the automatic extraction](media/Plot-Delineation/image_5.jpg)
+
+### Step 4 — Label the Plots
+
+Click **Labeling** in the GRYFN Plot Extraction Tool and complete the
+following steps:
+
+- Load the map and click **Load**.
+- Load the GeoJSON file created in the previous step:
+  - Manual method:
+    `project_name\manual_creation\project_name_plots_manual`
+  - Automatic method:
+    `project_name\plot_refinement\project_name_RP-plots`
+- Select the plot origin (Range 1, Row 1) by choosing position 1, 2,
+  3, or 4 as shown on the map.
+
+
+- Click **Label**, then **Export**, then **OK**.
+
+![Selecting the plot origin (Range 1, Row 1)](media/Plot-Delineation/image_6.jpg)
+
+
+### Step 5 — Add `fid` and `plot_id` Columns in QGIS
+
+The final step adds two calculated attribute columns to the GeoJSON
+file using QGIS.
+
+- Open the GeoJSON file in QGIS.
+- Right-click the layer in the **Layers** panel and select **Open
+  Attribute Table**.
+- Click the pencil icon (top left of the table) to enable editing.
+- Click the calculator icon to open the **Field Calculator**.
+
+![Opening the Field Calculator in the QGIS Attribute Table](media/Plot-Delineation/image_7.jpg)
+
+Add the `fid` column:
+
+- **Output field name:** `fid`
+- **Expression:** `$id + 1`
+- Click **Apply**, then **OK**.
+
+![Field Calculator — adding the fid column](media/Plot-Delineation/image_8.jpg)
+
+Add the `plot_id` column:
+
+- **Output field name:** `plot_id`
+- **Expression:** `row * 100 + range`
+- Click **Apply**, then **OK**.
+
+
+
+- Click the **Save** button (or press `Ctrl+S`) to save the edits.
+
+![Field Calculator — adding the plot_id column](media/Plot-Delineation/image_9.jpg)
 
 > [!NOTE]
 > Additional plot delineation methods will be documented here as they
 > are adopted by APPN.
+
+---
 
 ---

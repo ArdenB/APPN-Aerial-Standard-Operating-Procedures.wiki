@@ -1,6 +1,8 @@
 # Validation Flight Procedure
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/ValidationFlight/Validation_Flight.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/ValidationFlight/Validation_Flight.md).
+>
+> **This document last changed in revision 1.00.**
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ⬜ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -50,6 +52,10 @@
 > upcoming revisions. Treat the material below as a placeholder
 > scaffold only and do not rely on the current content for field use
 > until this notice is removed.
+>
+> Reworking of this document will occur as part of early-season APEx
+> work. Any validation flights flown in the meantime should follow the
+> [Standard Flight Procedure](Standard-Flight).
 
 ---
 

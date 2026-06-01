@@ -1,10 +1,12 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 >
-> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
+> **This document last changed in revision 1.00.**
+>
+> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
-<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a></p>
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a></p>
 <p align="center">
   <img src="https://img.shields.io/badge/CALViS-555555" alt="CALViS (current)" />
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
@@ -229,10 +231,12 @@ analysis across APPN operations.
    check [here](https://gml.noaa.gov/grad/solcalc/) if unsure).
 
    > [!NOTE]
-   > **TODO (EWG review):** solar noon is a moving target, so a ±20° window
-   > effectively permits flying at a lower solar altitude in Adelaide than in
-   > Brisbane. Consider whether to instead adopt the
-   > [GRYFN recommendation](https://gryfn.gitbook.io/gryfn-operations/sensing-technologies/hyperspectral).
+   > **To be confirmed by in-field testing:** solar noon is a moving target,
+   > so a ±20° window effectively permits flying at a lower solar altitude in
+   > Adelaide than in Brisbane. Whether to instead adopt the
+   > [GRYFN recommendation](https://gryfn.gitbook.io/gryfn-operations/sensing-technologies/hyperspectral)
+   > will be evaluated as part of the APEx experimental flights this season,
+   > and is tracked in the [future-release backlog](../../../TODO_FUTURE.md).
 
 2. Turn on the aeronautical radio and set to local CTAF (find in
    [ERSA](https://www.airservicesaustralia.com/aip/aip.asp)).
@@ -377,8 +381,10 @@ analysis across APPN operations.
 > possible. 
 
 > [!NOTE]
-> **TODO:** add a reference image and notes covering the recommended
-> sensor angle during exposure setting.
+> A reference image and notes covering the recommended sensor angle during
+> exposure setting will be added in a future revision (tracked in the
+> [future-release backlog](../../../TODO_FUTURE.md) and
+> [`/IMAGE_TODO.md`](../../../IMAGE_TODO.md)).
 
 9. Toggle Hyperspec III to the SWIR sensor.
 10. Repeat the frame period / exposure steps for the SWIR sensor.

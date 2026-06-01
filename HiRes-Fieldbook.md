@@ -1,10 +1,12 @@
 # APPN – Hi-Res Fieldbook
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/HIRES/HIRES_FieldBook.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/HIRES/HIRES_FieldBook.md).
 >
-> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
+> **This document last changed in revision 1.00.**
+>
+> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
-<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a></p>
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a></p>
 <p align="center">
   <a href="CALViS-Fieldbook"><img src="https://img.shields.io/badge/CALViS-6f901e" alt="CALViS" /></a>
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
@@ -43,7 +45,7 @@ across APPN field nodes.
 > This section captures the cross-node working arrangements and outstanding
 > decisions agreed for the current season. It is project / coordination
 > context rather than field procedure, and is mirrored in
-> [TODO.md](../../../TODO.md) for tracking.
+> [TODO_FUTURE.md](../../../TODO_FUTURE.md) for tracking.
 
 ### Team responsibilities (proposed — to be confirmed by each node)
 
@@ -81,7 +83,7 @@ across APPN field nodes.
 4. [APPN Hi-Res Mission Standard Types](#appn-hi-res-mission-standard-types) —
    Table 1 standard mission bundles.
 5. [Camera Capture Settings](#camera-capture-settings) — aperture, shutter,
-   ISO, focus, and white balance, including
+   ISO, and focus, including
    [setting exposure with the live histogram](#setting-exposure-with-the-live-histogram).
 6. [Onsite Preflight Operations](#onsite-preflight-operations) — weather
    and airspace checks, GCP layout, payload mount, and aircraft setup.
@@ -236,12 +238,12 @@ Pre-tuned parameter bundles for the four APPN Hi-Res Mission Standard Types.
 Flight parameters must match the application and must not deviate from these
 settings.
 
-| Standard Mission Type | Scenario                                                                                       | Altitude   | Speed       | Shutter   | Aperture | Overlap |
+| Standard Mission Type | Scenario                                                                                       | Altitude   | Speed       | Shutter   | Aperture | Overlap (Frontlap/Sidelap) |
 | :-------------------- | :--------------------------------------------------------------------------------------------- | :--------- | :---------- | :-------- | :------- | :------ |
-| **Type 1**            | Plant counting / small structures (flowers, heads, early lesions, emergence counting)          | 12 m       | 0.9–1.6 m/s | ≥ 1/4000  | f/8      | 80/80   |
-| **Type 2**            | Plot phenotyping (canopy traits, vigour)                                                       | 30–50 m    | 2.4–4.1 m/s | ≥ 1/4000  | f/8      | 80/80   |
-| **Type 3**            | Canopy coverage / plot averages                                                                | 50–70 m    | 4.1–5.7 m/s | ≥ 1/4000  | f/8      | 80/80   |
-| **Type 4**            | Large-area flat terrain ortho (efficiency mode)                                                | 80–120 m   | 6.5–9.8 m/s | ≥ 1/4000  | f/8      | 80/80   |
+| **Type 1**            | Plant counting / small structures (flowers, heads, early lesions, emergence counting)          | 12-20 m       | 1.6–2.7 m/s | ≥ 1/4000  | f/8      | 80/80 recommended, but 80/75 minimum   |
+| **Type 2**            | Plot phenotyping (canopy traits, vigour)                                                       | 30–50 m    | 2.4–4.1 m/s | ≥ 1/4000  | f/8      | 80/80 recommended, but 80/75 minimum   |
+| **Type 3**            | Canopy coverage / plot averages                                                                | 50–70 m    | 4.1–5.7 m/s | ≥ 1/4000  | f/8      | 80/80 recommended, but 80/75 minimum   |
+| **Type 4**            | Large-area flat terrain ortho (efficiency mode)                                                | 80–120 m   | 6.5–9.8 m/s | ≥ 1/4000  | f/8      | 80/80 recommended, but 80/75 minimum   |
 
 ---
 
@@ -295,14 +297,12 @@ guidance, see [Sensor Configuration Reference (Table 2)](#sensor-configuration-r
 5. Display the **live histogram** and confirm there is no sustained clipping
    in the highlights or shadows. Do **not** use any **EV compensation
    (+/-)** — allow ISO to adjust automatically within the configured range.
-6. **White balance** — fixed to **Sunny / 5500 K** (apply this setting in
-   all light conditions).
-7. Before take-off, **test-fire the camera** (from the DJI Pilot 2 app and
+6. Before take-off, **test-fire the camera** (from the DJI Pilot 2 app and
    M350 Controller) and confirm that the image is written successfully to
    the storage media.
-8. Ensure any legacy data has been downloaded and backed up. Format the
+7. Ensure any legacy data has been downloaded and backed up. Format the
    memory card from the DJI Pilot 2 app menus within the M350 Controller.
-9. Before starting the mission, manually fly to the planned operating
+8. Before starting the mission, manually fly to the planned operating
    altitude with the camera pointing down at the crop / plants. Confirm
    that the live preview and histogram show correct exposure.
 
@@ -599,19 +599,12 @@ in. Follow the steps below and the instructional video on gimbal balancing:
 [![Video titled: Balancing the P3 Payload | Phase One](media/HiRes-Fieldbook/image_e4daeed9ebec.jpg)](https://youtu.be/T-foiXM-1tk?si=UCUcDNS9dvxEnD_t)
 
 > [!NOTE]
-> **[NC17]** @franco to write :)
-
-> [!NOTE]
-> 🖼️ **Image needed (photos):** Step-by-step photo sequence of the
-> gimbal-balance procedure — close-ups of each balance-adjustment
-> point on the P3 gimbal, plus a reference photo of the final settings
-> table values — to accompany the written steps below.
-
-1. X
-2. Y
-3. Z
-4. P
-5. Q
+> **The detailed step-by-step balance procedure is still being written**
+> (assigned to @franco) and will be added in a future revision, along with
+> a photo sequence and a final settings-table reference (tracked in the
+> [future-release backlog](../../../TODO_FUTURE.md) and
+> [`/IMAGE_TODO.md`](../../../IMAGE_TODO.md)). Until then, follow the Phase
+> One instructional video linked above.
 
 > [!TIP]
 > **Record and photograph the settings** (add to a settings table) so you

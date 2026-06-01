@@ -1,6 +1,8 @@
 # Data Folder Structure
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/DataManagement/DataFolderStructure/DataFolderStructure.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/DataManagement/DataFolderStructure/DataFolderStructure.md).
+>
+> **This document last changed in revision 1.00.**
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 

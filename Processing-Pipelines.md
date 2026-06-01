@@ -1,10 +1,12 @@
 # Processing Pipelines
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/Processing_Pipelines.md).
 >
-> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
+> **This document last changed in revision 1.00.**
+>
+> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
-<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a></p>
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a></p>
 <p align="center">
   <a href="CALViS-Fieldbook"><img src="https://img.shields.io/badge/CALViS-6f901e" alt="CALViS" /></a>
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
@@ -19,7 +21,7 @@
 > [!IMPORTANT]
 > This page documents the **standardised GRYFN processing pipelines** used
 > within APPN for UAV-based data processing, intended for trained APPN staff
-> processing CALViS, GOBI, HiRes, and M3M datasets. Adherence to the
+> processing CALViS and GOBI. Adherence to the
 > pipelines below ensures reproducibility, quality assurance, and
 > cross-project comparability. For any processing run that **deviates from
 > the standard pipeline**, detailed records must be kept of every parameter
@@ -40,18 +42,6 @@ compatibility, see
 
 For additional information about all steps in this document, see the 
 [Gryfn Documentation](https://gryfn.gitbook.io/gryfn-software/documentation/quick-start-guide)
-
-> [!IMPORTANT]
-> **Document status — work in progress.**
-> This page is a draft and requires further revision before it can be
-> considered final.
->
-> **Outstanding TODOs:**
->
-> - [ ] CALViS walkthrough author / reviewer: Richard Harwood.
-> - [ ] Add the GOBI standard processing walkthrough (currently outputs only).
-> - [ ] Automate handling of GNSS `.TO4` files in the raw-data formatting
->       step.
 
 ---
 
@@ -141,7 +131,7 @@ can be bundled. The raw data folder will look like this:
 > When you download the VNIR data it has the **LiDAR data nested inside**
 > the VNIR folder, and the **VNIR dark frames** are in the same folder.
 > The **SWIR dark frames** are in a separate folder. The GNSS folder
-> contains the relevant `.TO4` files (automated handling is WIP).
+> contains the relevant `.TO4` files.
 
 ### 3. Create the graw bundle
 
@@ -266,9 +256,54 @@ for the canonical specifications, file sizes, and software compatibility.
 |---|---|---|---|---|
 | LiDAR Digital Surface Model (DSM) | `LiDAR_DSM.tif` | 8 cm (fixed) | GeoTIFF | Extent: VNIR scene |
 | LiDAR Digital Terrain Model (DTM) | `LiDAR_DTM.tif` | 1 m | GeoTIFF | Extent: processing extent |
-| Combined LiDAR Point Cloud | `LiDAR_CombinedPointCloud.las` | Native point spacing | LAS | Outliers removed during combination |
+| Combined LiDAR Point Cloud | `LiDAR_CombinedPointCloud.las/.laz` | Native point spacing | LAS | Outliers removed during combination |
 | VNIR Orthomosaic | `VNIR_Orthomosaic.bin` | 4 cm (GSD-based) | ENVI (`.bin` + `.hdr`) | binning = 2, radiometric calibration applied |
 | SWIR Orthomosaic | `SWIR_Orthomosaic.bin` | 4 cm (GSD-based) | ENVI (`.bin` + `.hdr`) | binning = 2, radiometric calibration applied |
+
+### Inspecting the CALViS Outputs. 
+
+To inspect the DSM, DTM, RGB orthomosiac and the VNIR orthomosiac we recommend  QGIS https://qgis.org/, shown below is QGIS v4.0 +, to view the pointcloud we recommend CloudCompare https://www.cloudcompare.org/. Note that the same approach works for the GOBI products, the only difference being the RGB orthomosiac whcih can also be viewed in QGIS. 
+
+The data outputs are stored in the "products" folder in the gpro 
+
+   ![CALVIS_products](media/Processing-Pipelines/CALVIS_products.png)
+
+#### Inspecting the VNIR orthomosiac
+
+Open QGIS 4 and drag and drop the VNIR ".bin" then select "add layers"
+
+   ![CALVIS_products](media/Processing-Pipelines/load_vnir_qgis.png)
+
+You will notice that the hyperspectral orthomosiac has a poor visualisation , this is because the default bands (wavelengths) visualised in in QGIS are not ideal. We recommend setting the visualisation to Red Green Blue. To do this double click the file in the “Layers” section of QGIS, navigate to symbology and set the Red Green and Blue bands to the appropriate colour. 
+
+
+   ![CALVIS_products](media/Processing-Pipelines/RGB_VNIR.png)
+
+Next, it can be helpful to investigate, and sanity check some reflectance values.  To do this we can use the “Identify Features” button.  Click the button and then click a pixel on the orthomosiac. A good sanity check is to use a GRYFN panel, for example click on the 30% panel and check that the values are hovering around the 30% reflectance. One you click a pixel it defaults to a table, switching it to “graph” can make it easier to quickly interpret.  
+
+   ![CALVIS_products](media/Processing-Pipelines/qgis_31_panel_vnir.png)
+
+Following this you can click on grass, a crop, whatever is of interest to your flight (below is grass) 
+
+   ![CALVIS_products](media/Processing-Pipelines/qgis_grass.png)
+
+The steps for the SWIR are the same except  there are no presets for RGB bands. 
+
+
+If your VNIR Orthmosiac looks  odd, it can be good to check your DSM to make sure the LIDAR was working. To investigate your DSM just drag and drop the “.TIF” file into QGIS (note that this is actually a GeoTiff and contains spatial information). Make sure that the min max values make logical sense (e.g. the distance between the ground and the tallest feature)
+
+![alt text](media/Processing-Pipelines/qgis_dsm.png)
+
+Lastly, if you want to view your point cloud you can drag and drop the (.las or .laz file) into CloudCompare
+
+![alt text](media/Processing-Pipelines/cloud_compare.png)
+
+![alt text](media/Processing-Pipelines/cloud_compare_yes_to_all.png)
+
+![alt text](media/Processing-Pipelines/cloud_compare_point_cloud.png)
+
+All these steps apply to the GOBI the only difference being the RGB image (which is a Geotiff and loads just like the DSM)
+
 
 ---
 
@@ -278,8 +313,8 @@ The GOBI standard processing pipeline is defined by
 [`Gobi_standard_pipeline_v1.0.yaml`](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/ProcessingPipelines/yaml/Gobi_standard_pipeline_v1.0.yaml).
 
 > [!NOTE]
-> The GOBI standard processing walkthrough is **TODO**. The outputs of the
-> standard GOBI pipeline are documented below.
+> The GOBI workflow closely mirrors the CALViS walkthrough above; only
+> the GOBI-specific differences are called out below.
 
 The GOBI processing worflow is very similar to the CALViS. The main difference is that there is no SWIR but there is RGB data. 
 
@@ -445,3 +480,4 @@ for the canonical specifications, file sizes, and software compatibility.
 | Combined LiDAR Point Cloud | `LiDAR_CombinedPointCloud.las` | Native point spacing | LAS | Outliers removed during combination |
 | VNIR Orthomosaic | `VNIR_Orthomosaic.bin` | 4 cm (GSD-based) | ENVI (`.bin` + `.hdr`) | binning = 2, radiometric calibration applied |
 | RGB Orthomosaic | `RGB_Orthomosaic.tif` | 0.6 cm (fixed) | GeoTIFF | Feature-matching (SIFT) bundle adjustment applied |
+

@@ -1,10 +1,12 @@
 # APPN – Aerial Data QC Protocols
 
-> **Locked revision 1.0** — published 2026-05-25. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/QAprocess/AerialDataQC.md).
+> **Locked revision 1.00** — published 2026-06-01. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/QAprocess/AerialDataQC.md).
 >
-> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ⬜ Adopted &nbsp;·&nbsp; [Full tracker](Status)
+> **This document last changed in revision 1.00.**
+>
+> **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
-<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-approved-blue" alt="status: approved" /></a></p>
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a></p>
 <p align="center">
   <a href="CALViS-Fieldbook"><img src="https://img.shields.io/badge/CALViS-6f901e" alt="CALViS" /></a>
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>
@@ -14,6 +16,11 @@
 </p>
 
 
+
+> [!IMPORTANT]
+> **The full QC pipeline is still under active development.** It is being
+> developed and tested as part of the early-season APEx flights, and parts
+> of this protocol may change as that work progresses.
 
 > [!NOTE]
 > This document describes procedures for measuring the uncertainty of drone
@@ -198,9 +205,11 @@ a GeoJSON with one point per GCP and the fields `ID`, `X`, `Y`, `Z`, plus an
 explicit CRS. The exact conversion process depends on the GCP hardware
 (Aeropoint, Trimble, etc.).
 
-> [!IMPORTANT]
-> **TODO:** Document the conversion process for each supported GCP type
-> (Aeropoint, Trimble, …).
+> [!NOTE]
+> A step-by-step conversion process for each supported GCP type (Aeropoint,
+> Trimble, …) will be added in a future revision. This item is tracked in the
+> [future-release backlog](../../../TODO_FUTURE.md). Until then, follow the
+> hardware vendor's export workflow and the field-checks listed below.
 
 Common issues to watch for during conversion:
 
@@ -334,8 +343,56 @@ Run the QA code at
 observed (drone) and reference (surveyed) GCP locations. The report produces
 per-point residuals and overall RMSE in X, Y, and Z.
 
+The code pairs each observed point in `QC_GCP_points.geojson` with the
+matching reference point in `QC_GCP_groundtruth_points.geojson` using the
+`GCP_name` / `ID` fields (see [Naming Conventions](#naming-conventions)), so
+those identifiers **must** match exactly for a point to appear in the report.
+
+**What the report contains**
+
+- **Per-point residuals** — the signed difference between the observed and
+  reference position for every paired GCP, in metres, broken out as
+  `dX`, `dY`, and `dZ` (easting, northing, and height) plus the horizontal
+  (`dXY = sqrt(dX² + dY²)`) and total 3D offset. These identify whether an
+  error is uniform across the site (suggesting a systematic shift or datum
+  problem) or localised to individual points (suggesting a digitising or
+  ground-truth error).
+- **Summary statistics** — overall **RMSE** in X, Y, and Z, the horizontal
+  and 3D RMSE, and the mean (bias) and standard deviation of the residuals.
+  A large mean relative to the standard deviation indicates a systematic
+  offset; a large standard deviation indicates noisy or inconsistent
+  georeferencing.
+- **Point count** — the number of GCPs successfully paired. If this is lower
+  than the number of GCPs placed in the field, check for unmatched
+  `GCP_name` / `ID` values before interpreting the result.
+
+**How to interpret the result**
+
+1. Check the **point count** first — a report built from only one or two
+   paired GCPs is not a reliable accuracy estimate.
+2. Inspect the **mean residual (bias)**. A consistent non-zero bias in X, Y,
+   or Z across all points usually points to a CRS / height-datum mismatch
+   (see the common issues under [Field Data Collection](#field-data-collection))
+   rather than a true positional error, and can often be corrected without
+   reprocessing.
+3. Inspect **individual large residuals**. A single GCP with a much larger
+   offset than the rest is most often a mis-digitised observed point or a
+   bad ground-truth measurement — re-check that point before concluding the
+   flight has failed.
+4. Compare the **RMSE** against the acceptance thresholds below.
+
+**Where to save the report**
+
+Save the generated report alongside the input vector layers in the
+`T1_proc/QC_data/` folder (see [File Storage](#file-storage)) so the residuals
+travel with the dataset.
+
 > [!IMPORTANT]
-> **TODO:** Write this section and include lots of info.
+> **Pass / fail thresholds.** Flag a flight for **caution** when the RMSE
+> exceeds **5 cm**, and treat it as a **fail** when the RMSE exceeds
+> **10 cm**. Record the reported values in the QC log and review any flight
+> that breaches the caution threshold. These limits will be evaluated further
+> during the APEx flights to confirm they are appropriate.
 
 
 ---
@@ -349,7 +406,7 @@ all processing in software like GPT is complete.
 CALViS and GOBI flights conducted prior to the *Operational Excellence in APPN
 Hyperspectral Imaging* SIF likely consist of one GRYFN reflectance panel
 (used to generate the ELM in the GRYFN Processing Tool) along with additional
-panels for validation.
+panels for validation.### Extracting Pixels into a Table
 
 File naming, format (GeoJSON preferred), and storage location for the
 polygons created below all follow the
@@ -387,9 +444,10 @@ flight was collected.*
 
 #### 2. Create the Vector Layer
 
-> [!IMPORTANT]
-> **TODO:** Richard please check and update this section. with info about 
-> new panels
+> [!NOTE]
+> This section is pending review and expansion (panel-specific guidance) by
+> Richard Harwood, tracked in the
+> [future-release backlog](../../../TODO_FUTURE.md).
 
 
 1. Navigate to **Layer → Create Layer → New GeoPackage Layer…** for GeoJSON
@@ -458,7 +516,7 @@ within the panel, they should be included.
 
    ![Save dialog](media/QA-Process/image_a77a81d079ab.png)
 
-### Extracting Pixels into a Table
+
 
 Arden Burrell has made a Python script that can go through the APPN standard
 folder structure, extract the values into a table, and save that as a `.csv`
@@ -476,6 +534,16 @@ have the following columns:
 band, wavelength, value, Panel_ref, node, project, site, sensor, date, run, panel_name, type, gpro_nu
 ```
 
+### Accuracy reporting
+
+> [!NOTE]
+> A spectral accuracy-reporting procedure is planned but not yet defined.
+> Developing an acceptable spectral accuracy baseline requires data from the
+> APEx flights; once that data is available, this section will document how
+> the extracted panel reflectances are compared against their known values
+> and the pass/fail criteria that result. This item is tracked in the
+> [future-release backlog](../../../TODO_FUTURE.md).
+
 ---
 
 
@@ -484,4 +552,13 @@ band, wavelength, value, Panel_ref, node, project, site, sensor, date, run, pane
 
 > [!WARNING]
 > This section is still a work in progress.
+
+> [!NOTE]
+> Both the LiDAR **sampling** and **accuracy-reporting** procedures are
+> planned but not yet defined. Developing the sampling workflow and an
+> acceptable LiDAR accuracy baseline requires data from the APEx flights;
+> once that data is available, this section will document how LiDAR
+> calibration surfaces are sampled, how the results are compared against
+> their reference values, and the pass/fail criteria that result. This item
+> is tracked in the [future-release backlog](../../../TODO_FUTURE.md).
 
