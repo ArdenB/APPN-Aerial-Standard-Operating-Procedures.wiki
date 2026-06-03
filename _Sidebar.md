@@ -32,7 +32,7 @@
 - [Data Folder Structure](Data-Folder-Structure)
 
 ### Processing & Data Products
-- [Processing Pipelines](Processing-Pipelines)
+- [Processing Pipelines](Gryfn-Processing-Pipelines)
 - [M3M Processing Pipeline](M3M-Processing-Pipeline)
 - [HiRes Processing Pipeline](HiRes-Processing-Pipeline)
 
@@ -40,4 +40,4 @@
 - [Main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures)
 - [Gryfn Gitbook](https://gryfn.gitbook.io/)
 
-_Locked revision 1.00 — 2026-06-02_
+_Locked revision 1.00 — 2026-06-03_

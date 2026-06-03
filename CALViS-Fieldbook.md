@@ -1,6 +1,6 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.00** — published 2026-06-02. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 >
 > **This document last changed in revision 1.00.**
 >
@@ -627,11 +627,11 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
 
 5. The bundled `.graw` should be saved in the same `T0_raw` folder.
 6. The `.gpro` should be generated using the APPN GPT Pipeline (see the
-   [Processing Pipelines](Processing-Pipelines)
+   [Processing Pipelines](Gryfn-Processing-Pipelines)
    document and the
-   [`Calvis_standard_pipeline_v1.0.yaml`](../../Pipelines/ProcessingPipelines/yaml/Calvis_standard_pipeline_v1.0.yaml)
+   [`Calvis_standard_pipeline_v1.0.yaml`](../../Pipelines/GryfnProcessingPipeline/yaml/Calvis_standard_pipeline_v1.0.yaml)
    in the adjacent
-   [`yaml/`](../../Pipelines/ProcessingPipelines/yaml/) folder) and
+   [`yaml/`](../../Pipelines/GryfnProcessingPipeline/yaml/) folder) and
    stored in the adjacent `T1_proc` folder.
 
    Formal path:

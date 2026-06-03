@@ -1,6 +1,6 @@
 # Standard Data Products
 
-> **Locked revision 1.00** — published 2026-06-02. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/StandardDataProducts/Standard_Data_Products.md).
+> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Background/StandardDataProducts/Standard_Data_Products.md).
 >
 > **This document last changed in revision 1.00.**
 >
@@ -23,7 +23,7 @@ formats, and software compatibility. By default, products are delivered in
 available tools**.
 
 For the pipelines that generate these products, see
-[Processing Pipelines](Processing-Pipelines).
+[Processing Pipelines](Gryfn-Processing-Pipelines).
 
 For additional information about all GOBI and CALVIS products see the [Gryfn Documentation](https://gryfn.gitbook.io/gryfn-software/user-manual/new-job)
 

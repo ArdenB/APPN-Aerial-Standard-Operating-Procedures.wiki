@@ -1,6 +1,6 @@
 # Standard Flight Procedure
 
-> **Locked revision 1.00** — published 2026-06-02. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
+> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
 >
 > **This document last changed in revision 1.00.**
 >
@@ -267,7 +267,7 @@ the long axis of the survey area**.
 - **Redundancy.** Both panel sets can be ingested by the GRYFN Processing
   Tool (GPT) during radiometric calibration, providing a backup if
   one panel set is shaded, disturbed, or otherwise unusable. See the
-  [Processing Pipelines](Processing-Pipelines#reflectance-target-values)
+  [Processing Pipelines](Gryfn-Processing-Pipelines#reflectance-target-values)
   page for how panel reflectance targets are ingested during the ELM
   calibration.
 - **Improved reflectance retrieval** over longer flights where

@@ -8,7 +8,7 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-_Generated from `publish.yaml` on 2026-06-02 for revision 1.00._
+_Generated from `publish.yaml` on 2026-06-03 for revision 1.00._
 
 **Stages**
 
@@ -37,7 +37,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Spectral Panel Cleaning and Calibration](Spectral-Panel-Cleaning-and-Calibration) | Quality Assurance | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [Plot Delineation](Plot-Delineation) | Plot Protocols | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | The three delineation methods are still being cross-validated. |
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| [Processing Pipelines](Processing-Pipelines) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [Processing Pipelines](Gryfn-Processing-Pipelines) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [M3M Processing Pipeline](M3M-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [HiRes Processing Pipeline](HiRes-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 

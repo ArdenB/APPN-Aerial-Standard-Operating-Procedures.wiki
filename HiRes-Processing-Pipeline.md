@@ -1,6 +1,6 @@
 # HiRes Processing Pipeline
 
-> **Locked revision 1.00** — published 2026-06-02. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/HiResPipeline/HiRes_Processing_Pipeline.md).
+> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/HiResPipeline/HiRes_Processing_Pipeline.md).
 >
 > **This document last changed in revision 1.00.**
 >
@@ -20,7 +20,7 @@
 
 > 🚧 **Coming soon** — the formal HiRes processing pipeline documentation is
 > still in development. In the meantime, see the
-> [Processing Pipelines](Processing-Pipelines)
+> [Processing Pipelines](Gryfn-Processing-Pipelines)
 > overview and the
 > [HiRes Fieldbook](HiRes-Fieldbook) for sensor-side
 > context.
@@ -254,4 +254,153 @@ OpenDroneMap, or equivalent) — **not** the PhaseOne Image SDK.
   distinguishable from the standard `RGB_Orthomosaic.tif`.
 - Document required watermark / metadata flag marking the product as
   "display only — not for quantitative use".
+
+### Processing a HiRes flight in Agisoft Metashape. 
+
+#### NOTE: This is just a placeholder processing workflow so those new to HiRes can get a feel for the data and Agisoft. It is not perfect and its not a one size fits all approach. The APPN uniform approach has not been confirmed as of yet. - Richard Harwood 
+
+#### Step 1 — Locate the processed JPEGs
+
+![Folder of processed JPEGs](media/HiRes-Processing-Pipeline/1_folder_of_jpgs_processed.png)
+
+Start with a folder of the processed HiRes JPEG frames ready for import.
+
+#### Step 2 — Prepare the AeroPoints / GCP file
+
+![Formatted AeroPoints](media/HiRes-Processing-Pipeline/2_formatted_aeropoints.png)
+
+Format the AeroPoints (ground control points) into the layout Metashape
+expects — label, easting/northing (or lat/lon), and elevation.
+
+#### Step 3 — Load the JPEGs into Agisoft
+
+![JPEGs loaded into Agisoft](media/HiRes-Processing-Pipeline/3_jpges_loaded_agisoft.png)
+
+Drag and drop (or **Add Photos**) the processed JPEGs into the Metashape
+chunk so the images appear in the workspace.
+
+#### Step 4 — Set / convert the coordinate reference system
+
+![Convert CRS](media/HiRes-Processing-Pipeline/4_convert_CRS.png)
+
+Set the camera CRS and convert it to the project's target CRS so the imagery
+and control points share the same coordinate system.
+
+#### Step 5 — Import the AeroPoints
+
+![Load AeroPoints](media/HiRes-Processing-Pipeline/5_load_aerpoints.png)
+
+Import the formatted AeroPoints file as markers/GCPs, mapping the columns to
+the correct coordinate fields.
+
+#### Step 6 — Check the imported AeroPoints
+
+![Check loaded AeroPoints](media/HiRes-Processing-Pipeline/5_load_aerpoints_check.png)
+
+Verify the markers loaded correctly and sit in sensible positions relative to
+the camera locations.
+
+#### Step 7 — Hit "Yes to all"
+
+![Yes to GCP](media/HiRes-Processing-Pipeline/6_yes_to_gcp.png)
+
+
+#### Step 8 — Set up Align photos
+
+![Align photos](media/HiRes-Processing-Pipeline/7_align_photos.png)
+
+Run **Align Photos** to estimate camera positions and build the sparse point
+cloud.
+
+#### Step 9 — Run Alignment 
+
+![Aligned photos](media/HiRes-Processing-Pipeline/8_align_photos.png)
+
+
+#### Step 10 — Load a marker
+
+![Filter photos by marker](media/HiRes-Processing-Pipeline/9_filtrer%20photos%20by%20marker.png)
+
+
+
+Select a marker (GCP) to begin refining its position across the images. Select filter photos by marker to see which images contain the marker.  
+
+#### Step 11 — Inspect the distance from the aeropoint to the centre of the GCP
+![Load marker](media/HiRes-Processing-Pipeline/8_marker_load.png)
+
+
+#### Step 12 — Move the marker
+
+![Marker moved](media/HiRes-Processing-Pipeline/10_marker_moved.png)
+
+Drag the marker to its precise location on the ground control target in the
+image.
+
+#### Step 13 — Repeat across images and markers
+
+![Marker again](media/HiRes-Processing-Pipeline/11_marker_again.png)
+
+Repeat the marker placement on the remaining images so each GCP is accurately
+pinned across all views. Note that you should do ~ 5 images fro a GCP/Marker. Essentially repeat the process until the point is consistently falling in the middle of the GCP for a given marker. 
+
+#### Step 14 — Optimise cameras
+
+![Optimise cameras](media/HiRes-Processing-Pipeline/12_optmise_cameras.png)
+
+Run **Optimise Cameras** 
+
+#### Step 15 — Build point cloud
+
+![Build point cloud](media/HiRes-Processing-Pipeline/13_build_pointcloud.png)
+
+Start **Build Point Cloud** to generate the dense point cloud from the aligned
+imagery.
+
+#### Step 16 — Point cloud settings
+
+![Build point cloud settings](media/HiRes-Processing-Pipeline/14_build_pointcloud_2.png)
+
+Set the quality and depth-filtering options, then run the dense point cloud
+build.
+
+#### Step 17 — Build DEM
+
+![Build DEM](media/HiRes-Processing-Pipeline/15_build_dem.png)
+
+Start **Build DEM** to generate the digital elevation model from the point
+cloud.
+
+#### Step 18 — DEM settings
+
+![Build DEM settings](media/HiRes-Processing-Pipeline/16_build_dem2.png)
+
+Confirm the source data, projection, and resolution, then run the DEM build.
+
+#### Step 19 — Build orthomosaic
+
+![Build orthomosaic](media/HiRes-Processing-Pipeline/17_buiild_ortho.png)
+
+Start **Build Orthomosaic** to generate the orthorectified mosaic from the
+imagery and DEM.
+
+#### Step 20 — Orthomosaic settings
+
+![Build orthomosaic settings](media/HiRes-Processing-Pipeline/18_build_ortho2.png)
+
+Set the surface (DEM), blending mode, and resolution, then run the
+orthomosaic build.
+
+#### Step 21 — View the orthomosaic
+
+![View orthomosaic](media/HiRes-Processing-Pipeline/19_view_ortho.png)
+
+Inspect the finished orthomosaic for coverage, colour balance, and any
+mosaicing artefacts.
+
+#### Step 22 — Export the orthomosaic
+
+![Export orthomosaic](media/HiRes-Processing-Pipeline/20_export_ortho.png)
+
+Export the orthomosaic as a GeoTIFF, confirming the CRS, resolution, and
+output path.
 
