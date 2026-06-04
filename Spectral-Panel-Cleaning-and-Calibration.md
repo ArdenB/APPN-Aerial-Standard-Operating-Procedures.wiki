@@ -1,6 +1,9 @@
+> [!CAUTION]
+> **This repository is deprecated.** It has been superseded by the official APPN repository: **[APPN-Field-Protocols-and-Pipelines](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines)**. All changes must be made there — this repository is no longer maintained and its content may be out of date.
+
 # Spectral Panel Cleaning and Calibration
 
-> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/SpectralPanel/Spectral_Panel_Cleaning_and_Calibration.md).
+> **Locked revision 1.00** — published 2026-06-04. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/QA/SpectralPanel/Spectral_Panel_Cleaning_and_Calibration.md).
 >
 > **This document last changed in revision 1.00.**
 >

@@ -1,6 +1,9 @@
+> [!CAUTION]
+> **This repository is deprecated.** It has been superseded by the official APPN repository: **[APPN-Field-Protocols-and-Pipelines](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines)**. All changes must be made there — this repository is no longer maintained and its content may be out of date.
+
 # Standard Flight Procedure
 
-> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
+> **Locked revision 1.00** — published 2026-06-04. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
 >
 > **This document last changed in revision 1.00.**
 >
@@ -15,8 +18,6 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-
-**Version 0.1 – DRAFT, April 2026**
 
 > [!IMPORTANT]
 > This protocol outlines the standard operational flight procedure for

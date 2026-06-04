@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **This repository is deprecated.** It has been superseded by the official APPN repository: **[APPN-Field-Protocols-and-Pipelines](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines)**. All changes must be made there — this repository is no longer maintained and its content may be out of date.
+
 # Document Status
 
 <p align="center">
@@ -8,7 +11,7 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-_Generated from `publish.yaml` on 2026-06-03 for revision 1.00._
+_Generated from `publish.yaml` on 2026-06-04 for revision 1.00._
 
 **Stages**
 

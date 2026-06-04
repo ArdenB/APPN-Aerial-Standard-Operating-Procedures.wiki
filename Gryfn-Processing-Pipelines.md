@@ -1,6 +1,9 @@
+> [!CAUTION]
+> **This repository is deprecated.** It has been superseded by the official APPN repository: **[APPN-Field-Protocols-and-Pipelines](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines)**. All changes must be made there — this repository is no longer maintained and its content may be out of date.
+
 # Processing Pipelines
 
-> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/GryfnProcessingPipeline/Gryfn_Processing_Pipeline.md).
+> **Locked revision 1.00** — published 2026-06-04. Edit the working draft in the [main repository](https://github.com/ArdenB/APPN-Aerial-Standard-Operating-Procedures/blob/main/Protocols/Pipelines/GryfnProcessingPipeline/Gryfn_Processing_Pipeline.md).
 >
 > **This document last changed in revision 1.00.**
 >
@@ -15,8 +18,6 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-
-**Version 0.1 – DRAFT, May 2026**
 
 > [!IMPORTANT]
 > This page documents the **standardised GRYFN processing pipelines** used
